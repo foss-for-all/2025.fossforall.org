@@ -44,19 +44,39 @@ const tracks: Track[] = sessionsData.tracks;
 const submissionTypes: SubmissionType[] = sessionsData.submissionTypes;
 
 const youtubeLinks: Record<string, string> = {};
-const materialLinks: Record<string, { url: string; label: string }[]> = {};
+const materialLinks: Record<string, { url: string; label: string; title: string }[]> = {};
+
+function getMaterialTag(description: string, url: string, index: number): string {
+    if (description.includes('한국어')) return lang === 'ko' ? '한국어' : 'Korean';
+    if (/english/i.test(description)) return lang === 'ko' ? '영어' : 'English';
+    if (/demo/i.test(description)) return lang === 'ko' ? '데모 영상' : 'Demo Video';
+    if (/slide deck/i.test(description)) return lang === 'ko' ? '슬라이드' : 'Slides';
+    if (/\.pdf($|\?)/i.test(url) || /\bpdf\b/i.test(description)) return 'PDF';
+    if (url.includes('docs.google.com/presentation') || /google/i.test(description)) return 'Google Slides';
+    return String(index + 1);
+}
+
 for (const session of sessions) {
+    const rawMaterials: { url: string; title: string }[] = [];
     for (const resource of session.resources || []) {
         if (!resource.resource) continue;
         if (resource.resource.includes('youtube.com') || resource.resource.includes('youtu.be')) {
             if (!youtubeLinks[session.code]) youtubeLinks[session.code] = resource.resource;
         } else {
-            if (!materialLinks[session.code]) materialLinks[session.code] = [];
-            materialLinks[session.code].push({
+            rawMaterials.push({
                 url: resource.resource,
-                label: resource.description?.trim() || t('session.materials'),
+                title: resource.description?.trim() || t('session.materials'),
             });
         }
+    }
+    if (rawMaterials.length > 0) {
+        materialLinks[session.code] = rawMaterials.map((item, index) => ({
+            ...item,
+            label:
+                rawMaterials.length === 1
+                    ? t('session.materials')
+                    : `${t('session.materials')} (${getMaterialTag(item.title, item.url, index)})`,
+        }));
     }
 }
 
@@ -177,20 +197,6 @@ const sortedGroups = Object.entries(groupedSessions).sort((a, b) => {
                                     </span>
                                     <span>{session.content_locale}</span>
                                 </div>
-                                {materialLinks[session.code]?.length > 0 && (
-                                    <div class="content is-small mt-3 mb-2">
-                                        <p class="has-text-weight-semibold mb-1">{t('session.materials')}</p>
-                                        <ul class="mt-1">
-                                            {materialLinks[session.code].map((item) => (
-                                                <li>
-                                                    <a href={item.url} target="_blank" rel="noopener noreferrer">
-                                                        {item.label}
-                                                    </a>
-                                                </li>
-                                            ))}
-                                        </ul>
-                                    </div>
-                                )}
                                 <div class="buttons" style="margin-top: 1rem;">
                                     <a
                                         href={`${config.pretalx.baseUrl}/${config.pretalx.eventSlug}/talk/${session.code}/`}
@@ -227,6 +233,20 @@ const sortedGroups = Object.entries(groupedSessions).sort((a, b) => {
                                             <span>{t('session.video')}</span>
                                         </a>
                                     )}
+                                    {materialLinks[session.code]?.map((item) => (
+                                        <a
+                                            href={item.url}
+                                            title={item.title}
+                                            class="button is-success is-outlined"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                        >
+                                            <span class="icon">
+                                                <i class="fa-solid fa-paperclip" />
+                                            </span>
+                                            <span>{item.label}</span>
+                                        </a>
+                                    ))}
                                     {transcriptLinks[session.code] && (
                                         <a
                                             href={transcriptLinks[session.code]}
