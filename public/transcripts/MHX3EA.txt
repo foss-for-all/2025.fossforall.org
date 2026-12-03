@@ -1,7 +1,7 @@
 ﻿Title: RISC-V Architecture Bootstrapping: An Enterprise Linux Story
 Speaker: Louis Abel
 Event: FOSS for All Conference 2025 (2025-11-08)
-Note: Automatically generated live transcript. May contain speech recognition errors.
+Note: Automatically generated live transcript; obvious proper-noun and technical-term STT errors have been corrected.
 
 [00:00] Hello everyone my name is.
 [00:01] My name is Louis. I'm.
@@ -12,7 +12,7 @@ Note: Automatically generated live transcript. May contain speech recognition er
 [00:35] And sometimes, you know, funny, depending on your perspective and.
 [00:39] And all that because we all live in this weird tech, you know, tech world.
 [00:43] And we're always trying to do stuff and so.
-[00:49] So today I present architecture bootstrapping for RISC 5 or Risk 5 Enterprise Linux story.
+[00:49] So today I present architecture bootstrapping for RISC-V or RISC-V Enterprise Linux story.
 [00:57] Let's see.
 [00:58] So a little bit about me first.
 [01:00] I'm gonna just say like my I, I learned a little bit of Korean so.
@@ -36,8 +36,8 @@ Note: Automatically generated live transcript. May contain speech recognition er
 [02:26] Everything else fails, right?
 [02:28] And that means the success of all of these architectures relies on one another.
 [02:34] So think.
-[02:36] Like X eighty-ix.
-[02:37] That could be Intel, AMD, ARM, AR-64, our Power PC and our Z systems, right?
+[02:36] Like x86.
+[02:37] That could be Intel, AMD, ARM, AArch64, our PowerPC and our Z systems, right?
 [02:44] All four of those have to pass, right?
 [02:46] So because we maintain them all, right.
 [02:50] Secondary architectures it's.
@@ -46,7 +46,7 @@ Note: Automatically generated live transcript. May contain speech recognition er
 [03:14] Others in the project that.
 [03:17] You don't have an interest in this architecture, which we actually happen to have quite a few interested parties that are doing interesting stuff, so.
 [03:26] And of course, yeah, asking for help is encouraged, right?
-[03:32] So Risk 5 for those who don't know, it's the fifth version of the Risk architecture, which I believe it stands for Reduced Instruction set.
+[03:32] So RISC-V for those who don't know, it's the fifth version of the RISC architecture, which I believe it stands for Reduced Instruction set.
 [03:43] I forget what the C is.
 [03:44] I'm I'm like blanking, but it's an open standard instruction set and it's royalty free.
 [03:54] The whole point of it was to be usable, deployable, without any royalties and and all that and.
@@ -61,12 +61,12 @@ Note: Automatically generated live transcript. May contain speech recognition er
 [05:17] And then plus there's that potential for when 11 comes out.
 [05:22] You know it could.
 [05:23] It'll probably be a lot more official right around then that and I'll that'll be probably two or three years from now hopefully.
-[05:30] So Iraqi Linux 10, we released it alongside of our primary architectures, which.
+[05:30] So Rocky Linux 10, we released it alongside of our primary architectures, which.
 [05:39] We had quite a few people who didn't think this was going to actually happen, but I went out.
 [05:44] I strive to make sure that this was going to happen and it was very, it was a very long process, which I get, which I'll talk about here soon, but.
-[05:55] We support the Vision 5 twos.
+[05:55] We support the VisionFive 2s.
 [05:57] You can easily buy.
-[05:59] You can usually buy those pretty easily and then for 10.1 we're going to support the high five Premier P550 and then our special interest group.
+[05:59] You can usually buy those pretty easily and then for 10.1 we're going to support the HiFive Premier P550 and then our special interest group.
 [06:11] They're currently building kernel or working on kernels and stuff for other boards which I don't have my hands and I don't want to touch it.
 [06:18] I'm gonna let let our community handle the fun.
 [06:22] The more interesting stuff, right?
@@ -77,15 +77,15 @@ Note: Automatically generated live transcript. May contain speech recognition er
 [06:41] There is always a better way.
 [06:43] Right.
 [06:45] So but first.
-[06:47] The the prerequisites to get this whole thing going right required no arch packages, which is you know you can have the package. It can be installed to any architecture.
+[06:47] The the prerequisites to get this whole thing going right required noarch packages, which is you know you can have the package. It can be installed to any architecture.
 [06:59] I had to have a bootstrap repository.
 [07:02] I had to have a bunch of Rocky related packages.
 [07:04] I had to have macro packages.
-[07:08] And then I also needed a a Fedora Linux RISC 5 repository to use.
+[07:08] And then I also needed a a Fedora Linux RISC-V repository to use.
 [07:13] And there was 1 available, thankfully.
-[07:17] And then I had to have a disk set up that did not mess with the SD cards on my vision fives.
+[07:17] And then I had to have a disk set up that did not mess with the SD cards on my VisionFives.
 [07:25] And then of course a working mock configuration. And for those who don't know what mock is, it helps you build RPM packages in a clean, reproducible manner.
-[07:36] So we're going to talk about Ice Guzzi architect our sky scuzzy architecture the wrong way because I did things the wrong way the first time, right? So.
+[07:36] So we're going to talk about iSCSI architect our iSCSI architecture the wrong way because I did things the wrong way the first time, right? So.
 [07:48] I had storage so it's like OK.
 [07:50] You have some storage you can use, right? Good, right?
 [07:52] And I had about at. At the time I had like 4 terabytes worth.
@@ -97,9 +97,9 @@ Note: Automatically generated live transcript. May contain speech recognition er
 [08:11] Good, you have a four gig uplink to your network.
 [08:15] I have like a bunch of Ethernet cables.
 [08:17] Into my switch which was OK.
-[08:21] Also good I have Vlans so I could separate the traffic.
+[08:21] Also good I have VLANs so I could separate the traffic.
 [08:25] I didn't create a separate VLAN for the storage.
-[08:30] And even worse, I had my Ice Guzzi storage.
+[08:30] And even worse, I had my iSCSI storage.
 [08:35] Running on the same link as everything else.
 [08:39] So that basically meant that.
 [08:42] As things were building.
@@ -118,7 +118,7 @@ Note: Automatically generated live transcript. May contain speech recognition er
 [09:44] And so these are just kind of screenshots of like what my my storage looked like on the on the actual storage box.
 [09:53] Nothing too crazy. It's like, OK.
 [09:57] Plenty of storage.
-[09:58] Like I said, I did. I scuzzy.
+[09:58] Like I said, I did. iSCSI.
 [10:02] Again, it's not not super impressive, it's just, you know, stuff.
 [10:08] And basically I gave every builder about 110 gigs because they don't really need much.
 [10:13] They just need enough to.
@@ -132,7 +132,7 @@ Note: Automatically generated live transcript. May contain speech recognition er
 [10:40] The moral of that story is.
 [10:44] Don't start the longest running build as your first package.
 [10:49] On the worst architecture you could come up with.
-[10:54] Basically I built VCC first.
+[10:54] Basically I built GCC first.
 [10:58] GCC is the primary C compiler, right?
 [11:03] That took seven days to to build.
 [11:07] So the fact that it took seven days.
@@ -146,7 +146,7 @@ Note: Automatically generated live transcript. May contain speech recognition er
 [11:42] I was going to let it go.
 [11:45] And the reason why I stay, at least it's not SSHFS, is because.
 [11:52] We actually use SSHFS for very specific things for Rocky Linux 10.
-[12:00] When we're doing our, when we're doing like our images, our containers, our, our iOS and stuff.
+[12:00] When we're doing our, when we're doing like our images, our containers, our, our ISOs and stuff.
 [12:07] So we have to use this.
 [12:10] It is so slow.
 [12:11] It is so horribly slow.
@@ -155,8 +155,8 @@ Note: Automatically generated live transcript. May contain speech recognition er
 [12:24] So generally.
 [12:28] When we like our bootstrap something or we're getting ready for the next release or something, if we have to, there's usually like an order in which we have to kind of pay attention to, right?
 [12:39] And so it always starts with the GCC.
-[12:41] Then it goes to glibc and then we have anabin.
-[12:46] All those and all and I've been in friends then we have open SSL go laying Pearland.
+[12:41] Then it goes to glibc and then we have annobin.
+[12:46] All those and all annobin and friends then we have OpenSSL Golang Perl and.
 [12:53] LLVM Rust base libraries.
 [12:55] This is very important because if you don't do it in this order, you run into a lot of.
 [13:01] Let's just say you run into a lot of problems.
@@ -164,12 +164,12 @@ Note: Automatically generated live transcript. May contain speech recognition er
 [13:06] You'll get.
 [13:08] So tunnel visioned on something and not realize oh it's because I did something in the wrong order and then you just have to redo everything sometimes.
 [13:18] So when we were bootstrapping Rocky Linux 8 and we had to do the 32 bit packages, this was like part of that pain because.
-[13:29] There were some things I did in the wrong order which required me literally to start completely over and I was essentially trying to avoid this for for risk 5 and thankfully I did.
+[13:29] There were some things I did in the wrong order which required me literally to start completely over and I was essentially trying to avoid this for for RISC-V and thankfully I did.
 [13:43] But at the cost of a lot of time, right?
 [13:47] And so I always ask myself, OK, why do bad things happen to good IT people?
 [13:53] And I asked myself that every time I'm working on stuff, right?
 [13:58] If we go back and think about the GCC, the glibc, all that, it's like OK.
-[14:03] We have to think of that order every single time. We have to check for packages that might have been rebased. Because when I was basing everything off of Fedora, like, OK, what's the difference between that Fedora release and what Cento S Dream 10 was doing?
+[14:03] We have to think of that order every single time. We have to check for packages that might have been rebased. Because when I was basing everything off of Fedora, like, OK, what's the difference between that Fedora release and what CentOS Stream 10 was doing?
 [14:20] What were the differences?
 [14:21] And there were actually some clear differences.
 [14:23] There was actually some things that were like newer and Fedora or newer and stream.
@@ -200,7 +200,7 @@ Note: Automatically generated live transcript. May contain speech recognition er
 [16:13] Ah, and then they turn like some switches on, right?
 [16:16] Or they turn a couple of knobs right.
 [16:18] So this is like what I mean. So like in the spec files you can actually see.
-[16:22] This you can actually see like oh for like rel right?
+[16:22] This you can actually see like oh for like RHEL right?
 [16:26] Like OK, we X86 AMD power, bunch of other stuff right?
 [16:32] OK cool. But for everyone else like Fedora, they turn everything on.
 [16:39] And this is a problem because.
@@ -214,7 +214,7 @@ Note: Automatically generated live transcript. May contain speech recognition er
 [17:10] After about 10 days.
 [17:14] This is the order I had to use GCC to bootstrap this OK.
 [17:17] Cool, but I had to do it in this order.
-[17:20] LLVMLOD then clang.
+[17:20] LLVM, LLD then clang.
 [17:22] Stop and then start the process over to use itself and it was good.
 [17:27] Life was OK.
 [17:33] All I had to change was this.
@@ -225,12 +225,12 @@ Note: Automatically generated live transcript. May contain speech recognition er
 [17:52] I just had to get LLVM done.
 [17:55] And then build rust.
 [17:57] Life was good.
-[17:59] I bring up system D because I had to as bin utils. I had like a weird dependency on a newer bin utils that sent to a stream 10 didn't have.
+[17:59] I bring up systemd because I had to as binutils. I had like a weird dependency on a newer binutils that CentOS Stream 10 didn't have.
 [18:10] So I had to like do some workarounds for that.
 [18:14] So here's another source of pain, right? Patching things to make it work right? Some packages never built.
 [18:22] Because they didn't have the support. Some packages were a version behind the one that had the support. Some packages supported it but didn't have it in there. Like Java glibc, for example, would be like, oh hey, yeah, we have these unexpected files and so I would have to.
 [18:39] Like go and fix that.
-[18:41] I would have to patch bin utils to get the kernel to build and that that took me a few days to realize that.
+[18:41] I would have to patch binutils to get the kernel to build and that that took me a few days to realize that.
 [18:48] And then?
 [18:50] Some of our configs I had to do some heavy lifting and changes and then LTO.
 [18:54] You know that thing slowed.
@@ -244,7 +244,7 @@ Note: Automatically generated live transcript. May contain speech recognition er
 [19:39] Just a big long list of manual things. I didn't want to learn how to use a tool to do it. And so as I was getting ready to boot, I'm just like staring like at my at my MacBook screen and sure enough, I got it to boot up.
 [19:54] I was quite happy.
 [19:54] I'm like, oh hey, a grub screen.
-[19:57] Oh hey, look, there's System D.
+[19:57] Oh hey, look, there's systemd.
 [19:58] That's good.
 [19:59] And there's a login prompt.
 [20:03] I was like super like happy and like I was.
@@ -260,20 +260,20 @@ Note: Automatically generated live transcript. May contain speech recognition er
 [20:37] It's a it's a mess, right?
 [20:40] And and my poor P550 it's got no case and it.
 [20:47] Everything's at a horrible place.
-[20:49] There's my vision, fives with my fans.
+[20:49] There's my VisionFives with my fans.
 [20:52] And then my big boy box, of course. It's the most cleanest thing out of everything, right?
 [20:58] Your lab is only as clean as the last big thing you built.
 [21:01] Which was that last picture?
 [21:04] So for the future, right now we're trying to build, trying to get a new build system built.
 [21:09] We're kind of falling behind on that.
 [21:11] Just life gets in the way.
-[21:13] We want to support more riskified boards and we're planning on getting off of GitLab into Forge Joe, and we also want to get some boot C images.
+[21:13] We want to support more RISC-V boards and we're planning on getting off of GitLab into Forgejo, and we also want to get some bootc images.
 [21:21] But we, you know, we're trying to get people to help us on that.
 [21:27] Of course more vendor kernels to support more boards, which is what the alternative architectures people are working on additional hardware to.
 [21:34] Hopefully enable the future of Rocky Linux, especially on this architecture, right?
-[21:40] So send help. So if you're interested in helping us maintain risk, 5I encourage you to join Matter Most.
-[21:47] We have the altar channel that dedicates their time to stuff like this.
-[21:52] And also helping the Fedora project and the CentOS dream folks do.
+[21:40] So send help. So if you're interested in helping us maintain RISC-V, I encourage you to join Mattermost.
+[21:47] We have the AltArch channel that dedicates their time to stuff like this.
+[21:52] And also helping the Fedora project and the CentOS Stream folks do.
 [21:55] It is also is also great, right?
 [21:57] Because it will help.
 [21:59] It'll help them help us and it'll just, it'll be a nice constant positive loop, right? And that's it.
@@ -296,7 +296,7 @@ Note: Automatically generated live transcript. May contain speech recognition er
 [23:18] Can you ask that again?
 [23:31] That might be a more of a Brian question actually, because.
 [23:35] I don't know.
-[23:36] So if you have questions, the best place for a fast answer is our Matter Most chat server on chat.rockylinux.org. That's also in on our homepage on Rocky linux.org, there's a there's a nice little thing there.
+[23:36] So if you have questions, the best place for a fast answer is our Mattermost chat server on chat.rockylinux.org. That's also in on our homepage on rockylinux.org, there's a there's a nice little thing there.
 [23:54] And then if you have any other questions, you can always send an e-mail to hello@rockylinux.org and one of us will help you out there.
 [24:08] Well, thank you very much.
 [24:10] Thank you so much.
