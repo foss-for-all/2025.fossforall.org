@@ -25,7 +25,7 @@ export const SpeakerOrganizations = [
     organization: "Couchbase",
   },
   {
-    name: "장형기",
+    name: "장형기 (Hyunggi Chang)",
     organization: "Tenstorrent",
   },
 ];
