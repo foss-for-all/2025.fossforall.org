@@ -43,5 +43,6 @@ export default {
     "nav.team": "Team",
     "session.feedback": "Feedback",
     "session.video": "Watch Video",
+    "session.youtubeChannel": "Watch Session Videos on YouTube",
   },
 };

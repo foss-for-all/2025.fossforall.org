@@ -43,5 +43,6 @@ export default {
     "nav.team": "준비한 사람들",
     "session.feedback": "피드백",
     "session.video": "영상 보기",
+    "session.youtubeChannel": "발표 영상 보기 (YouTube)",
   },
 };

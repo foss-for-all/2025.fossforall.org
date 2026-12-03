@@ -1,0 +1,404 @@
+[
+  {
+    "code": "Z9UYRU",
+    "title": "COSCUP",
+    "abstract": "<p>COSCUP is an open-source conference community in Taiwan. We will introduce Taiwan&#39;s open source community culture and community ecology here. This is a great opportunity to get to know the Taiwanese community and explore potential opportunities or collaborations.</p>\n",
+    "description": "<p>COSCUP (Conference for Open Source Coders, Users, and Promoters) is an annual conference in Taiwan, jointly organized by open-source communities. Established in 2006, it has been a key driving force of Taiwan’s Free and Open Source Software Movement (FOSSM). The mission of COSCUP is to provide a platform that connects developers, users, and advocates of open-source software, fostering the growth and adoption of Free/Libre and Open-Source Software (FLOSS) through its annual conferences.</p>\n",
+    "logo": "https://pretalx.fossforall.org/media/2025-call-for-booths/question_uploads/banner-logo-fa16038e_23MLp31.svg",
+    "speakerDetails": [
+      {
+        "code": "JHPRFP",
+        "name": "Mac Taylor",
+        "biography": "I am currently a member of the COSCUP 2025 program team, where I focus on building connections with international communities and coordinating speaker exchange programs. Professionally, I am a backend engineer working with Java, Golang, Rust, Python, and Elixir. I enjoy devising creative and innovative solutions to solve problems, particularly in my professional work. I have been actively involved in both open source and local tech communities for many years. Build the community, operations, and long-term community development, helping to foster collaboration and knowledge-sharing among developers.",
+        "avatar_url": "https://pretalx.fossforall.org/media/avatars/JHPRFP_XI5G2eF.png"
+      }
+    ],
+    "gravatarHashes": [
+      {
+        "code": "JHPRFP",
+        "hash": "6eb69b0814b24f2a7651869e371b4f684e1c7d392395fc4c10dca51b412a5abc"
+      }
+    ]
+  },
+  {
+    "code": "UGDFHV",
+    "title": "Debian",
+    "abstract": "<p>The Debian Project <a href=\"https://www.debian.org/\">https://www.debian.org/</a></p>\n",
+    "description": "<p>데비안(Debian)은 전 세계 자원봉사자들이 함께 만드는 자유 소프트웨어 운영체제입니다. 데비안 안에는 웹브라우저, 오피스, 그래픽 툴, 개발 도구, 서버 소프트웨어 등 수천 개의 프로그램이 들어 있어, 설치만으로 바로 사용할 수 있는 완전한 시스템을 제공합니다. 안정성과 보안이 뛰어나며, 개인부터 기업·연구기관까지 다양한 환경에서 널리 쓰이고 있습니다.</p>\n<p>Debian is a free software operating system developed collaboratively by volunteers from all around the world. It includes thousands of programs such as web browsers, office suites, graphic tools, development utilities, and server software, providing a complete system ready to use right after installation. Known for its stability and security, Debian is widely used across various environments—from individuals to enterprises and research institutions.</p>\n",
+    "logo": "https://pretalx.fossforall.org/media/2025-call-for-booths/question_uploads/IMG_9331_6kgUHwr.png",
+    "speakerDetails": [
+      {
+        "code": "EAC3VH",
+        "name": "김윤성",
+        "biography": "Debian / Linux Kernel Contributor",
+        "avatar_url": "https://pretalx.fossforall.org/media/avatars/EAC3VH_50cFvP9.png"
+      },
+      {
+        "code": "LYHYZ8",
+        "name": "changwoo",
+        "biography": "",
+        "avatar_url": ""
+      },
+      {
+        "code": "UKEY7B",
+        "name": "Euiseo Cha",
+        "biography": "Organizer of Ubuntu Korea LoCo (2023 ~ )",
+        "avatar_url": "https://pretalx.fossforall.org/media/avatars/UKEY7B_WNzz0YN.jpg"
+      },
+      {
+        "code": "9PWGP9",
+        "name": "김종민",
+        "biography": "Debian Developer.\r\njmkim@debian.org",
+        "avatar_url": "https://pretalx.fossforall.org/media/avatars/9PWGP9_2kdEAQH.jpeg"
+      }
+    ],
+    "gravatarHashes": [
+      {
+        "code": "EAC3VH",
+        "hash": "ab4896af0c45ce33c63f89daf38f8122112971552c39b1cf1a8153a21a711e6a"
+      },
+      {
+        "code": "LYHYZ8",
+        "hash": "c32f88261b832129d84741a8884e3187cef9cdc372369959474ba0b6a087bc06"
+      },
+      {
+        "code": "UKEY7B",
+        "hash": "bc41b612a257ba232b16b0d1d310042961cf96d46c950ff41fd82a1171c25ddd"
+      },
+      {
+        "code": "9PWGP9",
+        "hash": "9ab5c6930e957eaac49cd5b913bfd0ed4f6bc7e151f5018378d7be2c2efdf03f"
+      }
+    ]
+  },
+  {
+    "code": "9DAW8F",
+    "title": "OpenStreetMap 한국커뮤니티",
+    "abstract": "<p>OpenStreetMap 한국커뮤니티는 누구나 자유롭게 사용할 수 있는 오픈소스 세계 지도를 만드는 프로젝트, OpenStreetMap의 한국 지역 커뮤니티입니다. 자원봉사자들로 이루어져 함께 논의하고 정보를 수집하며 지리 데이터를 구축하고 있습니다.</p>\n<p>또한 국내외 다양한 분야에서 OpenStreetMap을 활용할 수 있도록 웹 &amp; 모바일 지도 앱, 지리공간 데이터 조작 및 처리 도구, 경로 탐색 엔진 등의 다양한 OpenStreetMap 관련 오픈소스 소프트웨어에 기여하고 있습니다.</p>\n",
+    "description": "<ul>\n<li>국내의 OpenStreetMap 활용 사례(네이버 지도/카카오맵, Missing Maps 구호 활동, 나무위키의 철도 노선도 등) 소개</li>\n<li>OpenStreetMap을 활용한 오픈소스 소프트웨어를 개발하면서 겪는 어려움 공유하기</li>\n<li>스티커 소개 및 나눠주기</li>\n</ul>\n",
+    "logo": "https://pretalx.fossforall.org/media/2025-call-for-booths/question_uploads/OSM_Korea_Unification_flag_XXMQFlP.svg",
+    "speakerDetails": [
+      {
+        "code": "8YRZRY",
+        "name": "황동하",
+        "biography": "* OpenStreetMap 한국커뮤니티(2017~)\r\n* OpenStreetMap 한국커뮤니티 텔레그램 채널 관리자(2019~)\r\n* OpenStreetMap 한국커뮤니티 포럼 중재자(2022~)",
+        "avatar_url": "https://pretalx.fossforall.org/media/avatars/8YRZRY_zluJsHq.jpg"
+      }
+    ],
+    "gravatarHashes": [
+      {
+        "code": "8YRZRY",
+        "hash": "954b6b1d0034bfaf76a5b0a3b28ca560cbc56dcaa35cca50e497a047aed07d72"
+      }
+    ]
+  },
+  {
+    "code": "U9KXHL",
+    "title": "OSPN OpenSource People Network Japan",
+    "abstract": "<p>OpenSource People Network Japan has organized the Open Source Conference—a nationwide gathering of open source enthusiasts—since 2004. The event takes place in Tokyo, Osaka, Kyoto, Hokkaido, Fukuoka, and other local cities across Japan. At the conference, we bring together a wide range of open source contributors and enthusiasts who are deeply rooted in their local communities.\nWe will also introduce Japan’s open source culture at the FOSS for All 2025 event.</p>\n",
+    "description": "<p>We will introduce the Open Source Conference in Japan and showcase a variety of IT Dōjinshi (同人誌) books—an important part of Japanese subculture connected to our community. Many of these books were donated for the FOSS for All 2025 event by authors I had the pleasure of meeting at Comic Market 106 (Summer) in Japan, along with contributions from GishoHaku (技書博), a Japanese IT Dōjinshi community.</p>\n",
+    "logo": "https://pretalx.fossforall.org/media/2025-call-for-booths/question_uploads/OSPN_jCi1GBo.jpg",
+    "speakerDetails": [
+      {
+        "code": "VVRG9Y",
+        "name": "Masafumi Ohta",
+        "biography": "Masafumi is now leading the Raspberry Pi community in Japan and helping businesses with Raspberry Pi, especially in Asia. He has also been moderating the OSPN-Japan track at COSCUP since 2019.\r\nMasafumi is not trying new business with Sake/Wine breweries to introduce Japanese 'brewing' culture with IT to overseas visitors to Japan; he wants them to discover new things during their visit.",
+        "avatar_url": "https://pretalx.fossforall.org/media/avatars/VVRG9Y_8LkTMxv.jpg"
+      }
+    ],
+    "gravatarHashes": [
+      {
+        "code": "VVRG9Y",
+        "hash": "1c644ed630158b0513c845c1a215d2a2333b0be5ade42780e19d2fb5f4f7fa3f"
+      }
+    ]
+  },
+  {
+    "code": "CVYWWM",
+    "title": "VideoLAN",
+    "abstract": "<p>비디오랜(VideoLAN)은 동영상 및 기타 미디어 포맷을 재생하기 위해 소프트웨어를 개발하는 비영리 단체입니다.\nVideoLAN은 VLC, FFmpeg, x264, dav1d 등의 오픈소스 소프트웨어를 개발합니다. 이 중 VLC는 56억 건 이상의 다운로드 수를 가진 동영상 플레이어입니다. FFmpeg은 멀티미디어를 제어할 때 사용하는 소프트웨어이며, 해당 분야의 표준이라 할 수 있을 정도로 수많은 회사가 사용합니다.</p>\n",
+    "description": "<p>VideoLAN에 대한 소개, 굿즈 경품 추첨 (스티커, 엽서, 꼬깔콘 모자!)</p>\n",
+    "logo": "https://pretalx.fossforall.org/media/2025-call-for-booths/question_uploads/vlc128x128_0ESg8CM.png",
+    "speakerDetails": [
+      {
+        "code": "MAJQ9L",
+        "name": "Seha",
+        "biography": "",
+        "avatar_url": ""
+      },
+      {
+        "code": "YDXTNG",
+        "name": "YANG",
+        "biography": "학생",
+        "avatar_url": "https://pretalx.fossforall.org/media/avatars/YDXTNG_HZVb9S4.jpg"
+      },
+      {
+        "code": "BQUTZE",
+        "name": "sanggun",
+        "biography": "컴퓨터공학과 재학생",
+        "avatar_url": "https://pretalx.fossforall.org/media/avatars/BQUTZE_9BI46EM.jpg"
+      },
+      {
+        "code": "XBBYVF",
+        "name": "문성준",
+        "biography": "- FOSS for All 운영진\r\n- Video Dev Days 2024 Organizer\r\n- Google Summer of Code - VideoLAN\r\n- https://github.com/OctopusET",
+        "avatar_url": "https://pretalx.fossforall.org/media/avatars/XBBYVF_nPaLQze.jpg"
+      }
+    ],
+    "gravatarHashes": [
+      {
+        "code": "MAJQ9L",
+        "hash": "5569948a37adee48f03149110ce530229d3a5285e662cb1d63d180391c5ecab0"
+      },
+      {
+        "code": "YDXTNG",
+        "hash": "1311c7a5aadb557330b084cdb0e2ea76f7bca672e1627a8dbc4b1364fbfaf67c"
+      },
+      {
+        "code": "BQUTZE",
+        "hash": "08a04b02f2be5cdf9f940e931d07b2aac44395309c5f908618410bdae51a5f75"
+      },
+      {
+        "code": "XBBYVF",
+        "hash": "18ab8eccc05dad807d9ff89944340b2dd68c70d1ff10bd62462ffa45afdbb320"
+      }
+    ]
+  },
+  {
+    "code": "YFSBEM",
+    "title": "우분투 한국 커뮤니티",
+    "abstract": "<p>우분투 한국 커뮤니티는 Ubuntu Community Council 인증 공식 우분투 지역 커뮤니티 입니다. 온라인 커뮤니티 및 문서 서비스 제공, 각종 세미나와 컨퍼런스 개최, 우분투 및 관련 오픈소스 기술에 대한 그룹 스터디와 연구/개발 및 프로젝트 등 다양한 활동을 하고 있습니다.</p>\n",
+    "description": "<p>우분투 한국 커뮤니티를 소개하고, 많은 교류를 기대하고 있습니다.</p>\n",
+    "logo": "https://pretalx.fossforall.org/media/2025-call-for-booths/question_uploads/2025-09-16__1.10.46_1zPGCmf.png",
+    "speakerDetails": [
+      {
+        "code": "QBPWXG",
+        "name": "임한",
+        "biography": "우분투 한국 커뮤니티 오거나이저",
+        "avatar_url": ""
+      }
+    ],
+    "gravatarHashes": [
+      {
+        "code": "QBPWXG",
+        "hash": "5427c83404b7c5f55d74cc338810571e18a70a17692611314c21b424b6f22686"
+      }
+    ]
+  },
+  {
+    "code": "CAWM3E",
+    "title": "코드포코리아",
+    "abstract": "<p>디지털 기술로 사회 문제를 함께 해결하는 시민들의 시빅해킹 커뮤니티, 코드포코리아입니다.</p>\n",
+    "description": "<p>2020년 2월. 17명의 사람들이 코로나19 공공데이터 개방을 요구하는 공동대응을 통해 활동을 시작했습니다. 이 활동은 200여명의 시빅해커와 함께 공적 마스크 앱을 만드는 결과로 이어져, 코로나19 사태에 도움이 되었습니다. 코드포코리아는 이 활동을 계기로 결성되어 이제는 대한민국의 시빅해커 또는 공익데이터 운동을 하는 시민들, 기술로 사회에 기여하려는 시민과 기관의 네트워크로 성장하고 있습니다.</p>\n",
+    "logo": "https://pretalx.fossforall.org/media/2025-call-for-booths/question_uploads/codeforkorea_logo_2_1000px_78drcxA.png",
+    "speakerDetails": [
+      {
+        "code": "B7ENSV",
+        "name": "달로스",
+        "biography": "데이터 개방과 아카이빙에 관심이 있으며, 안전과 돌봄에 대한 주제로 안심이, 지역화폐, 산업재해 프로젝트를 참여하였습니다.",
+        "avatar_url": "https://pretalx.fossforall.org/media/avatars/B7ENSV_pwN80Qw.png"
+      }
+    ],
+    "gravatarHashes": [
+      {
+        "code": "B7ENSV",
+        "hash": "a8fd62a391d287c70f4f8b2dd31bfae06fea8d98994ab4e82a2f2545de12539c"
+      }
+    ]
+  },
+  {
+    "code": "UL8P8M",
+    "title": "한국 스프링 사용자 모임",
+    "abstract": "<p>2007년에 설립된 한국 스프링 사용자 모임(KSUG)은 스프링을 사용하거나 관심을 가진 개발자들이 모여 기술과 정보를 나누고 함께 성장하는 커뮤니티입니다. KSUG은 매년 기술 컨퍼런스 &#39;Spring Camp&#39;, 가을 세미나, 정기 스터디를 비롯한 다채로운 오프라인 활동을 통해 개발자 생태계에 기여하고 있습니다.</p>\n",
+    "description": "<p>오픈소스 커뮤니티와 함께 성장하고 싶으신가요? </p>\n<p>한국 스프링 사용자 모임은 스프링 기술 생태계에 기여하는 개발자들의 모임입니다. 저희 부스에서 커뮤니티 기여자의 모임인 일꾼단과 커피챗을 나누며 커뮤니티에 궁금한 점이나 기여하는 방법을 찾아보세요. </p>\n<p>한국 스프링 사용자 모임의 여러 온 / 오프라인 활동, 행사 소식과 특별한 스프링 굿즈 이벤트도 여러분을 기다립니다.</p>\n",
+    "logo": "https://pretalx.fossforall.org/media/2025-call-for-booths/question_uploads/logo_RkI8cp8.png",
+    "speakerDetails": [
+      {
+        "code": "UPWZK9",
+        "name": "Seokhyeon Kim",
+        "biography": "다양한 도메인에서 업무 경험을 쌓고 있는 백엔드 엔지니어로 스프링 프레임워크를 기반으로 한 기술을 전문적으로 다루고 있습니다. 현재는 한국 스프링 사용자 모임의 리더로 활동하고 있습니다.",
+        "avatar_url": "https://pretalx.fossforall.org/media/avatars/UPWZK9_qIn674t.png"
+      }
+    ],
+    "gravatarHashes": [
+      {
+        "code": "UPWZK9",
+        "hash": "5edb2bdd93191ac6125c4b74f9a3e4c3f0fe483eba4cda9324121e5fcf775ae2"
+      }
+    ]
+  },
+  {
+    "code": "3RUHK7",
+    "title": "Couchbase",
+    "abstract": "<p><a href=\"https://www.couchbase.com/\">https://www.couchbase.com/</a></p>\n",
+    "description": "<p>카우치베이스는 미국에 본사를 두고 있는 NoSQL 데이터 플랫폼으로, 국내에는 약 3년전에 진출 하였습니다. 국내외에서 다양한 레퍼런스를 가지고 있지만, 아직 국내 커뮤니티 혹은 현업들에서 인지도가 높은 플랫폼은 아닙니다. 무료로 사용할 수 있는 커뮤니티 버전을 기반으로 다양한 커뮤니티 그룹, 멤버, 현업 분들과 의사소통 하고자 합니다.</p>\n",
+    "logo": "https://pretalx.fossforall.org/media/2025-call-for-booths/question_uploads/couchbase.CoEGccqM_gG7VTol.svg",
+    "speakerDetails": [
+      {
+        "code": "JAS3KN",
+        "name": "임택훈",
+        "biography": ".",
+        "avatar_url": "https://pretalx.fossforall.org/media/avatars/JAS3KN_SausU1G.jpg"
+      }
+    ],
+    "gravatarHashes": [
+      {
+        "code": "JAS3KN",
+        "hash": "e68b060eea46705e198b0b96120581fb1138513ebff4c05e11c95e263d94465b"
+      }
+    ]
+  },
+  {
+    "code": "8V3ABG",
+    "title": "DeepComputing",
+    "abstract": "<p><a href=\"https://deepcomputing.io/\">https://deepcomputing.io/</a></p>\n",
+    "description": "<p>Formed in 2022 by a group of dedicated RISC-V pioneers, DeepComputing is headquartered in Hong Kong. We share an enduring passion for advancing the adoption and implementation of RISC-V beyond existing ISA chipsets. Our aim is to create bold new products. With faith in our diverse and dedicated partners, we believe in the promising new future of RISC-V. Together, we will focus on driving the development of the RISC-V ecosystem with products such as laptops, pads, workstations, headphones, smart watches, smart speakers, AR glasses and autonomous driving for toys and real world vehicles.</p>\n",
+    "logo": "https://pretalx.fossforall.org/media/2025-call-for-booths/question_uploads/DeepComputing.DF1mrcxS_gRv0auR.svg",
+    "speakerDetails": [
+      {
+        "code": "KGP7LT",
+        "name": "Joey Zeng",
+        "biography": ".",
+        "avatar_url": "https://pretalx.fossforall.org/media/avatars/KGP7LT_b0Z7YXh.jpg"
+      }
+    ],
+    "gravatarHashes": [
+      {
+        "code": "KGP7LT",
+        "hash": "d623cfd04b04173d02a5f1f0cb57edb979b04be57268650caa731bf1db3d005e"
+      }
+    ]
+  },
+  {
+    "code": "87YNHQ",
+    "title": "ExpressVPN",
+    "abstract": "<p><a href=\"https://www.expressvpn.com/\">https://www.expressvpn.com/</a></p>\n",
+    "description": "<p>2009년에 설립된 ExpressVPN은 수백만 명의 사용자에게 자신의 인터넷 경험을 제어할 수 있는 권한을 부여하고 있습니다. 수상 경력에 빛나는 ExpressVPN의 소비자 VPN 서비스는 오픈 소스 VPN 프로토콜인 Lightway를 기반으로 하며 단 몇 번의 클릭만으로 사용자의 개인 정보를 보호합니다. ExpressVPN의 Keys 비밀번호 관리자와 Aircove 공유기는 누구나 쉽게 디지털 개인 정보 보호 및 보안을 이용할 수 있도록 합니다. ExpressVPN의 제품은 PwC, Cure53, KPMG 등을 비롯한 제3자 전문가에 의해 폭넓게 검증되었습니다.</p>\n<p>인터넷 자유와 개인 정보 보호를 적극적으로 옹호하는 ExpressVPN은 Internet Defense League, OpenMedia 등을 비롯한 디지털 권리를 보호하기 위해 노력하는 비영리 단체의 재정적 후원자이기도 합니다.</p>\n<p>2021년 9월, ExpressVPN은 선도적인 개인 정보 보호 및 보안 브랜드인 Kape Technologies 패밀리에 합류했습니다.</p>\n",
+    "logo": "https://pretalx.fossforall.org/media/2025-call-for-booths/question_uploads/expressvpn.BmvJWT8n_UFHd7fU.svg",
+    "speakerDetails": [
+      {
+        "code": "FJSKJB",
+        "name": "Ni Chan",
+        "biography": ".",
+        "avatar_url": ""
+      }
+    ],
+    "gravatarHashes": [
+      {
+        "code": "FJSKJB",
+        "hash": "0f7c9e590a3aaedb529e7f0392503b32cea8a2a319a80be7c8636b4fd26606bc"
+      }
+    ]
+  },
+  {
+    "code": "VLELTR",
+    "title": "ONLYOFFICE",
+    "abstract": "<p>As an international company, ONLYOFFICE has employees and contributors across the globe, with offices located in Singapore, Dallas, Riga, London, Shanghai, Belgrade, Yerevan, and Tashkent.</p>\n<p><a href=\"https://www.onlyoffice.com\">https://www.onlyoffice.com</a></p>\n",
+    "description": "<p>ONLYOFFICE, an open-source office software project, focuses on advanced and secure office solutions. With over 10 million users worldwide, it is recognized for its innovation in the online office domain. The ONLYOFFICE ecosystem includes collaborative applications such as online editors for text documents, spreadsheets, presentations, forms, and PDFs, along with a room-based collaborative platform.</p>\n",
+    "logo": "https://pretalx.fossforall.org/media/2025-call-for-booths/question_uploads/onlyoffice.D_nhhngm_TuuRlmE.svg",
+    "speakerDetails": [
+      {
+        "code": "F397E8",
+        "name": "Ekaterina Choi",
+        "biography": "",
+        "avatar_url": "https://pretalx.fossforall.org/media/avatars/F397E8_WbipWmO.jpeg"
+      }
+    ],
+    "gravatarHashes": [
+      {
+        "code": "F397E8",
+        "hash": "42b5ede4a1eab97d4bd8d2e7461f48e7de4ba92a912ea14fe540b5ad23a40650"
+      }
+    ]
+  },
+  {
+    "code": "MFPV33",
+    "title": "OPDC",
+    "abstract": "<p><a href=\"https://opdc.kr/\">https://opdc.kr/</a></p>\n",
+    "description": "<p>(사)오픈플랫폼 개발자커뮤니티(Open Platform Developer Community, OPDC)는 오픈플랫폼 및 이와 관련된 서비스의 개발 생산성과 품질을 향상시키고 관련 소프트웨어 개발자의 역량 강화와 상호 교류에 헌신하며, 오픈 소스 소프트웨어 개발과 확산을 위한 활동 지원을 통해 오픈 소스 기술참상에 기여함을 그 설립목적으로 활동을 수행 합니다</p>\n",
+    "logo": "https://pretalx.fossforall.org/media/2025-call-for-booths/question_uploads/opdc.BCuyoadE_4LrLdsi.svg",
+    "speakerDetails": [],
+    "gravatarHashes": []
+  },
+  {
+    "code": "SGC3XD",
+    "title": "OpenUP (NIPA)",
+    "abstract": "<p><a href=\"https://oss.kr/\">https://oss.kr/</a></p>\n",
+    "description": "<p>정보통신산업진흥원(NIPA)의 산하 조직인 OpenUP(오픈소스 소프트웨어 통합지원센터)은, 오픈소스SW를 개발, 공유, 활용하기를 원하는 개발자, 기업, 정부를 지원하고, 수요(기업, 공공기관)와 공급(개발자, 기업)의 선순환 구조를 이루어 오픈소스SW의 활성화 허브 역할을 수행하고 있습니다.</p>\n",
+    "logo": "https://pretalx.fossforall.org/media/2025-call-for-booths/question_uploads/nipa.DUarN5o__wqf6hXV.svg",
+    "speakerDetails": [
+      {
+        "code": "EVSXBD",
+        "name": "Open UP",
+        "biography": ".",
+        "avatar_url": "https://pretalx.fossforall.org/media/avatars/EVSXBD_7vkHEyv.jpg"
+      }
+    ],
+    "gravatarHashes": [
+      {
+        "code": "EVSXBD",
+        "hash": "d80d102384c031d8dc98685d4aba3a15440cb36464d5cd04931eedb9e5f70778"
+      }
+    ]
+  },
+  {
+    "code": "LGCEA7",
+    "title": "Rainlab",
+    "abstract": "<p>저희는 도쿄를 거점으로 하고 있는 엔지니어링 회사입니다.</p>\n<p><a href=\"https://rainlab.co.jp/\">https://rainlab.co.jp/</a></p>\n",
+    "description": "<p>소프트웨어 엔지니어링, 시스템 아키텍쳐 디자인, 애플리케이션 기획 및 개발 등을 하고 있습니다. GNU/Linux와 같은 Unix계열의 운영체제로 서버를 관리/운영 하고 있습니다.</p>\n",
+    "logo": "https://pretalx.fossforall.org/media/2025-call-for-booths/question_uploads/rainlab.Ch0edQJO_C9Q3xaV.svg",
+    "speakerDetails": [
+      {
+        "code": "BTW3YM",
+        "name": "Irikawa",
+        "biography": ".",
+        "avatar_url": "https://pretalx.fossforall.org/media/avatars/BTW3YM_xqYKLAC.jpg"
+      }
+    ],
+    "gravatarHashes": [
+      {
+        "code": "BTW3YM",
+        "hash": "920061397f83e46a509bca9c83296687d08ef934c3a3488e76d2b296fb7d6870"
+      }
+    ]
+  },
+  {
+    "code": "NWUYLR",
+    "title": "Rocky Linux",
+    "abstract": "<p><a href=\"https://rockylinux.org\">https://rockylinux.org</a></p>\n",
+    "description": "<p>Rocky Linux is a free and open-source community-built Enterprise Linux distribution.</p>\n",
+    "logo": "https://pretalx.fossforall.org/media/2025-call-for-booths/question_uploads/Rocky_Linux_logo_kVvmevi.svg",
+    "speakerDetails": [],
+    "gravatarHashes": []
+  },
+  {
+    "code": "7NL7AH",
+    "title": "Stadia Maps",
+    "abstract": "<p><a href=\"https://stadiamaps.com/\">https://stadiamaps.com/</a></p>\n",
+    "description": "<p>Stadia Maps offers location APIs for humans. Thousands of companies of all sizes use Stadia Maps to contextualize their data on a map, solve logistics problems, build fitness experiences, and more. We back our customers up with no-surprise billing, world-class reliability, strong privacy guarantees, and real human support.</p>\n",
+    "logo": "https://pretalx.fossforall.org/media/2025-call-for-booths/question_uploads/stadiamaps.D9H_Fjbn_E8Fmylm.svg",
+    "speakerDetails": [
+      {
+        "code": "AML8UV",
+        "name": "Ian Wagner",
+        "biography": "",
+        "avatar_url": ""
+      }
+    ],
+    "gravatarHashes": [
+      {
+        "code": "AML8UV",
+        "hash": "e2cfc23b1fc5f12291052d2f0161afefbcc61949942c2af77478cdd365d76f67"
+      }
+    ]
+  },
+  {
+    "code": "VWBW8T",
+    "title": "Tenstorrent",
+    "abstract": "<p><a href=\"https://tenstorrent.com/\">https://tenstorrent.com/</a></p>\n",
+    "description": "<p>Tenstorrent builds high-performance AI computers based on RISC-V architecture and has an open-source software stack. Led by veteran CPU architect Jim Keller, Tenstorrent delivers full-stack AI compute solutions: chips, workstations, systems, software, and IP licensing.</p>\n",
+    "logo": "https://pretalx.fossforall.org/media/2025-call-for-booths/question_uploads/tenstorrent.BvoA6oQl_CEY5XNW.svg",
+    "speakerDetails": [],
+    "gravatarHashes": []
+  }
+]

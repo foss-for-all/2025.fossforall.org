@@ -1,73 +1,17 @@
 ---
 const { lang } = Astro.props;
-import { renderMarkdown } from "@/lib/utils";
 import { WebsiteConfig } from "@/config";
-import { createHash } from 'crypto';
-import type { Booth, BoothAnswer, BoothSpeaker } from "@/models/Booth";
+import type { Booth } from "@/models/Booth";
 import { BoothCardAndModal } from "@/components/BoothCardAndModal";
 import { SponsorsList } from "@/data/sponsors";
+import boothsData from "@/data/pretalx/booths.json";
 
 const config = WebsiteConfig(lang);
-const LOGO_QUESTION_ID = 6; // The ID for the 'Organization Logo' question
-
-// Get all sponsor names
 const sponsors = SponsorsList(lang);
 const sponsorNames = sponsors.flatMap(tier => tier.items.map(sponsor => sponsor.name));
 
-// Fetch booths data (speakers in the 2025-call-for-booths event)
-const speakersResponse = await fetch(
-    `${config.pretalx.baseUrl}/api/events/2025-call-for-booths/speakers/`,
-    {
-        headers: new Headers({
-            Authorization: "Token " + import.meta.env.PRETALX_TOKEN,
-        }),
-    },
-);
-const boothSpeakers: BoothSpeaker[] = (await speakersResponse.json())["results"];
+const booths: Booth[] = boothsData.filter(booth => config.pretalx.boothsToExpose?.includes(booth.code));
 
-// Fetch booths data (submissions in the 2025-call-for-booths event)
-// Include questions to get answers with uploaded files (logos)
-const boothsResponse = await fetch(
-    `${config.pretalx.baseUrl}/api/events/2025-call-for-booths/submissions/?questions=3,6&expand=answers.question`,
-    {
-        headers: new Headers({
-            Authorization: "Token " + import.meta.env.PRETALX_TOKEN,
-        }),
-    },
-);
-
-const boothsData = await boothsResponse.json();
-let booths: Booth[] = boothsData?.results || [];
-
-// Filter booths by the configured boothsToExpose list
-booths = booths.filter(booth => config.pretalx.boothsToExpose?.includes(booth.code));
-
-// Process markdown and extract logos at build time
-if (booths.length > 0) {
-    booths = await Promise.all(booths.map(async (booth) => {
-        let logoUrl = null;
-        if (booth.answers && booth.answers.length > 0) {
-            const logoAnswer = booth.answers.find(
-                (answer: BoothAnswer) => answer.question.id === LOGO_QUESTION_ID && answer.answer_file
-            );
-            if (logoAnswer) {
-                logoUrl = logoAnswer.answer_file;
-            }
-        }
-
-        return {
-            ...booth,
-            abstract: await renderMarkdown(booth.abstract),
-            description: await renderMarkdown(booth.description),
-            speakerDetails: booth.speakers.map(speakerId =>
-                boothSpeakers.find(speaker => speaker.code === speakerId)
-            ).filter(Boolean) as BoothSpeaker[],
-            logo: logoUrl,
-        };
-    }));
-}
-
-// Categorize booths into community and sponsor booths based on booth name
 const sponsorBooths = booths
     .filter(booth => sponsorNames.includes(booth.title))
     .sort((a, b) => a.title.localeCompare(b.title));
@@ -90,10 +34,7 @@ const communityBooths = booths
                         booth={booth}
                         config={config}
                         lang={lang}
-                        gravatarHashes={booth.speakerDetails?.map(speaker => ({
-                            code: speaker.code,
-                            hash: createHash("SHA256").update(speaker.email, "utf-8").digest("hex")
-                        })) || []}
+                        gravatarHashes={booth.gravatarHashes || []}
                     />
                 ))
             }
@@ -114,10 +55,7 @@ const communityBooths = booths
                         booth={booth}
                         config={config}
                         lang={lang}
-                        gravatarHashes={booth.speakerDetails?.map(speaker => ({
-                            code: speaker.code,
-                            hash: createHash("SHA256").update(speaker.email, "utf-8").digest("hex")
-                        })) || []}
+                        gravatarHashes={booth.gravatarHashes || []}
                     />
                 ))
             }

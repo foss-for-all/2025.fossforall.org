@@ -1,0 +1,184 @@
+[
+  {
+    "code": "7GADBL",
+    "name": "Justin Yoo",
+    "biography": "Justin is a Principal Developer Advocate at Microsoft. He always looks for ways for developer to be more productive and efficient. His main focus area nowadays is AI, cloud-native and open-source projects.",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/7GADBL_EaOgAWr.png",
+    "gravatarHash": "339786f1c73f753069b8e8ed84852a10fc768e06c364ff9e76c23f23ec25a6e4"
+  },
+  {
+    "code": "9AKWQ7",
+    "name": "Louis Abel",
+    "biography": "Release Engineering, Infra & IDM",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/9AKWQ7_7c5s2e2.png",
+    "gravatarHash": "9b7a3e83307adb0c740ef2dd2e6e45b80d6ab3edce98d4e27ba5ccc1e5f13704"
+  },
+  {
+    "code": "9PWGP9",
+    "name": "김종민",
+    "biography": "Debian Developer.\r\njmkim@debian.org",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/9PWGP9_2kdEAQH.jpeg",
+    "gravatarHash": "9ab5c6930e957eaac49cd5b913bfd0ed4f6bc7e151f5018378d7be2c2efdf03f"
+  },
+  {
+    "code": "BCM3F7",
+    "name": "Ian Wagner",
+    "biography": "Ian has been contributing to open-source projects, making his first contribution to FreeBSD ports over 20 years ago. Since then, he has found himself in both a contributor and a maintainer role, both at work and on personal projects. He is one of the cofounders of Stadia Maps, a location API company built on open data and open source, which actively gives back to the community through its involvement in the MapLibre organization, sponsorship of FOSS4G, and publishing of new open-source libraries.",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/BCM3F7_mlCSiV8.jpeg",
+    "gravatarHash": "94b9d86c8347a1aa027448385821e04d434d2fa6d31f1f83f179ee7481d4923d"
+  },
+  {
+    "code": "BSD9GZ",
+    "name": "유진의 (Jinny You)",
+    "biography": "국내외 스타트업에서 웹 및 모바일 개발 분야의 10년 이상 경력을 쌓아왔습니다. 다양한 프로젝트에 직접 참여하며 수십 건의 프로덕트를 개발, 런칭해왔습니다.\r\n최근 2년간은 ThorVG 프로젝트의 메인테이너로 활동하며, 벡터 그래픽 엔진 개발과 오픈소스 생태계라는 새로운 도메인에서 다시 도전하고 있습니다.\r\n\r\nWith over 10 years of experience in web and mobile development, he has participated in numerous projects and successfully developed and launched dozens of products.\r\nFor the past two years, he has served as a maintainer of the ThorVG project, contributing to the development of a lightweight vector graphics engine and taking on new challenges in the open-source ecosystem.\r\n\r\n최근경력 (Recent Experience)\r\n•\tThorVG Project Maintainer (Dec 2023 – Present)\r\n•\tFrontend Engineer at LottieFiles (Nov 2023 – Present)",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/BSD9GZ_7ELY7NM.jpg",
+    "gravatarHash": "1bc79a57fc0cf7a9832b8f2e1bd87b96cb7ec09171f3fe9e6bf5d45098346948"
+  },
+  {
+    "code": "CXHEB7",
+    "name": "Yewon Lim",
+    "biography": "Yewon Lim is a Software Engineer passionate about AI, small Language Models (sLM), model lightweighting, and AGI. Her work centers on creating efficient systems and advancing the future of intelligent computing.",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/CXHEB7_l4O0sBO.png",
+    "gravatarHash": "c1ed7db54587a62adde904ea361446b3824a4482213b3bcef0d36e0732305b4f"
+  },
+  {
+    "code": "DPAYNK",
+    "name": "Harry Yoo",
+    "biography": "- Linux Kernel Developer @ Oracle (2025.02~)\r\n- SWE Intern @ SK Hynix (2024.12~2025.01)\r\n- Security SWE Intern @ NVIDIA (2024.06~2024.11)\r\n- SWE Intern @ Panmnesia (2023.09~2023.12)\r\n\r\nLinkedin: https://linkedin.com/in/hyeyoo",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/DPAYNK_pn0d1SE.jpeg",
+    "gravatarHash": "9c1464c6a52db119d582adf8daad064d74b3fa0ecdfc969b233b3727cef6d0d3"
+  },
+  {
+    "code": "EAC3VH",
+    "name": "김윤성",
+    "biography": "Upstream Linux Kernel Contribution\r\n- https://lore.kernel.org/lkml/?q=Yunseong\r\n･ CVE-2024-53186: Finding vulnerability on KSMBD’s SMB Request handling in the Linux Kernel\r\n･ CVE-2024-42235, CVE-2024-41021: Finding vulnerability on IBM Z architecture memory subsystem in the Linux Kernel:\r\n\r\n･ \"Head First Reporting of Linux Kernel CVEs: Practical Use of the Kernel Fuzzer\" on OpenSSF Community Day Japan 2025:\r\n- https://youtu.be/nGxzzORZm1o\r\n\r\n･ Ericsson: 5G Core Software Developer\r\n･ Maintaining Linux perf tools wiki: perf.wiki.kernel.org\r\n\r\n･ Linux Foundation's LFD441 certificated",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/EAC3VH_50cFvP9.png",
+    "gravatarHash": "ab4896af0c45ce33c63f89daf38f8122112971552c39b1cf1a8153a21a711e6a"
+  },
+  {
+    "code": "EHZXGW",
+    "name": "Joey",
+    "biography": "Joey Zeng is the Marketing Specialist at DeepComputing, focusing on global branding and communications for RISC-V and open-source AI products. She plans and executes international marketing campaigns, coordinates exhibition participation, and builds connections between DeepComputing and the global developer community. Passionate about open hardware and emerging computing technologies.",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/EHZXGW_118tsfx.PNG",
+    "gravatarHash": "6a32a9e949c6b680222c8e0da15878c10706b1afcf30d31b3f57088b684f7857"
+  },
+  {
+    "code": "ETTZZB",
+    "name": "서장협",
+    "biography": "Linux enthusiast since 2020, contributed to FOSS since 2021\r\n\r\nComputer Science & Engineering Undergraduate @ Seoul National University\r\n\r\nhttps://jhyub.dev/",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/ETTZZB_KvWv4H7.png",
+    "gravatarHash": "c897017d2d978609a77c9fa0d46778c3e6742713cdf3a65539c0d86f50be1581"
+  },
+  {
+    "code": "F397E8",
+    "name": "Ekaterina Choi",
+    "biography": "Sales Manager at ONLYOFFICE\r\nResponsible for customer acquisition and sales processes in South Korea",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/F397E8_WbipWmO.jpeg",
+    "gravatarHash": "42b5ede4a1eab97d4bd8d2e7461f48e7de4ba92a912ea14fe540b5ad23a40650"
+  },
+  {
+    "code": "FNSYXL",
+    "name": "이성민 (boltless)",
+    "biography": "[tangled.org](https://tangled.org) 개발자",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/FNSYXL_VtaHcqS.png",
+    "gravatarHash": "e4ce728e92f15ff82f4911450823fb54b60c52494c9cc9e5604682d48e7d913b"
+  },
+  {
+    "code": "GXDNSY",
+    "name": "반희수",
+    "biography": "",
+    "avatar_url": "",
+    "gravatarHash": "9a777352cb96d4cf95bb943b446a43b5c814ffc8c057af7437a972faa6461541"
+  },
+  {
+    "code": "HNECMJ",
+    "name": "한영빈",
+    "biography": "- Founder & President, FOSS for All\r\n- Advisor, Ubuntu Korea Community\r\n- Member, Ubuntu LoCo Council\r\n- Organizer, UbuCon Asia",
+    "avatar_url": "",
+    "gravatarHash": "49a9714ee4f87a4e7f314248cce7d8d6e7e774573dbeadd0ab98f3ae2abe6f1b"
+  },
+  {
+    "code": "JHPRFP",
+    "name": "Mac Taylor",
+    "biography": "I am currently a member of the COSCUP program team, where I focus on building connections with international communities and coordinating speaker exchange programs. Professionally, I am a backend engineer working with Java, Golang, Rust, Python, and Elixir. I enjoy devising creative and innovative solutions to solve problems, particularly in my professional work. I have been actively involved in both open source and local tech communities for many years. Build the community, operations, and long-term community development, helping to foster collaboration and knowledge-sharing among developers.",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/JHPRFP_XI5G2eF.png",
+    "gravatarHash": "6eb69b0814b24f2a7651869e371b4f684e1c7d392395fc4c10dca51b412a5abc"
+  },
+  {
+    "code": "L9HMWJ",
+    "name": "Matthias Geisler",
+    "biography": "True believer in (Kotlin) Multiplatform and working with it since 2019. Builds solutions for Android. \r\nOrganizer of KUG Berlin, GDG Android Berlin, XTC Berlin, and more.",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/L9HMWJ_h3cOhNy.jpg",
+    "gravatarHash": "e5f1626965bb218e8f3545f495b658b102e1c37dfa39e53cba5c3d0d024993b6"
+  },
+  {
+    "code": "LAY7R9",
+    "name": "洪 民憙 (Hong Minhee)",
+    "biography": "저는 자유·오픈 소스 소프트웨어를 만들며, 주로 Haskell, Python, TypeScript 같은 언어로 코딩합니다. [자유]·[오픈 소스] 소프트웨어와 [연합우주][](fediverse)의 열렬한 지지자이기도 합니다. 제 직업적 관심사로는 탈중앙 <abbr title=\"peer-to-peer\" >P2P</abbr> 네트워크와 정적 타입 함수형 프로그래밍 언어 등이 있습니다.\r\n\r\n그 외에도 사적으로 어원, 동아시아 언어 (<abbr title=\"Chinese–Japanese–Korean\" >CJK</abbr>), 한자, 나아가 [Unihan] 같은 것에 관심이 있습니다.\r\n\r\n제 자세한 소개는 제 개인 웹사이트인 [hongminhee.org]를 참고해 주세요.\r\n\r\n[자유]: https://www.gnu.org/philosophy/free-sw.html\r\n[오픈 소스]: https://opensource.org/osd\r\n[연합우주]: https://www.theverge.com/24063290/fediverse-explained-activitypub-social-media-open-protocol\r\n[Unihan]: https://www.unicode.org/reports/tr38/\r\n[hongminhee.org]: https://hongminhee.org/",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/LAY7R9_lbWDO5H.jpeg",
+    "gravatarHash": "b74bdc18b847b04cf1ce9550761ea4377fc639d87f9ac6877d942a5c73e263dc"
+  },
+  {
+    "code": "LJWUM8",
+    "name": "DaeHyun Sung",
+    "biography": "현재 리브레오피스(LibreOffice) 우리말 모임을 운영하고 있으며, LibreOffice에 번역 및 기여를 하고 있습니다. 또한 GNOME과 KDE의 한국어 관련으로 기여를 하였고 GNOME 응용 프로그램의 번역가로 활동하고 있습니다. 또한 많은 자유오픈소스 소프트웨어에 기여를 하였습니다. 예를들어, GNU libunistring, LibreOffice, KDE, GNOME응용프로그램입니다. 현재, TDF Membership 과 GNOME Foundation Member로 활동하고 있습니다. 저는 오픈소스에 관련된 것{기능 개선, 번역, 홍보, 커뮤니티} 등과 동아시아 문화 및 언어 전반{사투리, 중국어, 일본어, 몽골어 등)에 관심이 많습니다. 저의 취미는 언어 배우기 입니다. 예를들어, 영어, 일본어(日本語), 표준중국어(華語, 漢語 / 汉语)등등 입니다.",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/LJWUM8_LtfLtDI.jpg",
+    "gravatarHash": "944bfe3d79c1c40e6b2949eda234774ead9b92b076dc74902a7fea0f86e24350"
+  },
+  {
+    "code": "NLNGX7",
+    "name": "이세현",
+    "biography": "발표자 프로필: 발표자 이세현 님은 삼성전자, LG전자, Amazon Web Services를 거쳐 스타트업 CTO로 기술 리더십을 발휘했으며, 현재 Couchbase 시니어 솔루션즈 엔지니어로서 고객의 기술적 과제 해결과 AI·데이터 기반 비즈니스 혁신을 지원하고 있습니다.",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/NLNGX7_MlMEVsB.jpg",
+    "gravatarHash": "87ffc48fa89592ab432adc948d7113ec835378fa0b28b61d9c20a0e10ae9913f"
+  },
+  {
+    "code": "PKGFPR",
+    "name": "Seongjin Kim",
+    "biography": "현재 대학교에 재학중이면서, Theori에 재직중인 김성진입니다. 대학교에서 코딩을 공부한 이후, 꾸준하게 오픈소스 컨트리뷰션에 관심을 가지며 기여하고 있습니다.\r\n\r\n* 광운대학교 컴퓨터정보공학부 재학\r\n* Theori Junior Researcher\r\n* 2023 오픈소스 컨트리뷰션 아카데미 멘티 uftrace 최우수상\r\n* 각종 취약점 제보 이력 존재 (CVE 20개 가량, KVE 60개 가량, 비공개 버그바운티 10개 가량 등)",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/PKGFPR_XIgli7X.jpg",
+    "gravatarHash": "66a22e34fe0a1e303847d947a148c528eae3602e89cf449eb3cfb3efbc6108fd"
+  },
+  {
+    "code": "RCJWK7",
+    "name": "김인제",
+    "biography": "- 라인플러스 오픈챗 서버 개발자\r\n- 스프링, 스프링 배치, 라인의 아르메리아 등 오픈소스 다수 기여\r\n- 오픈소스 기여모임 커뮤니티 2년째 운영 중",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/RCJWK7_H9ehkrN.jpg",
+    "gravatarHash": "b916c8adba6184339f318913d2dbcbf4f8b8c88ffc56490920b9970b9ce724f5"
+  },
+  {
+    "code": "RTQMVT",
+    "name": "이광춘",
+    "biography": "공익법인 한국 R 사용자회 소속 데이터 과학자이자 AsiaR 한국 대표로서 오랫동안 국내 오픈소스 커뮤니티 활성화에 기여해왔습니다. 국내 최대 R 컨퍼런스인 '한국 R 컨퍼런스'와 월 100명 이상의 실무자가 참여하는 '서울 R 미트업'을 꾸준히 주최하며 지식 공유의 장을 만들어왔습니다. 또한, 오픈 통계 패키지 'BitStat2'와 같은 소프트웨어 개발은 물론, 본 발표에서 소개할 'bitPublish'를 활용하여 10여 권의 AI 및 데이터 과학 전문 서적을 직접 집필하고 출판하며 오픈소스 생태계의 성장과 확산을 위해 적극적으로 활동하고 있습니다.",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/RTQMVT_JoBieXH.jpg",
+    "gravatarHash": "e7808e0a1b5f29bf3f8d692847f00128cd0663bcdc9c6cfcc3ac9398d71b93a0"
+  },
+  {
+    "code": "VVRG9Y",
+    "name": "Masafumi Ohta",
+    "biography": "Masafumi is now leading the Raspberry Pi community in Japan and helping businesses with Raspberry Pi, especially in Asia. He has also been moderating the OSPN-Japan track at COSCUP since 2019.\r\nMasafumi is not trying new business with Sake/Wine breweries to introduce Japanese 'brewing' culture with IT to overseas visitors to Japan; he wants them to discover new things during their visit.",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/VVRG9Y_8LkTMxv.jpg",
+    "gravatarHash": "1c644ed630158b0513c845c1a215d2a2333b0be5ade42780e19d2fb5f4f7fa3f"
+  },
+  {
+    "code": "XGEJRN",
+    "name": "RichiH",
+    "biography": "Richard \"RichiH\" Hartmann is the Senior Developer Programs Director, a member of the Office of the CTO and a member of the OSPO of Grafana Labs. He is also Prometheus maintainer, OpenMetrics founder, OpenTelemetry member, and more. Among others, he was a CNCF Technical Oversight Committee member, a CNCF Governing Board member, the chair of the CNCF Technical Advisory Group on Observability, and other roles. He's the only one to receive the CNCF's \"Chop wood, carry water\" award for essential background twice. He also leads, organizes, or helps run various conferences from hundreds to 18,000 attendess, including but not limited to KubeCon, PromCon, FOSDEM, DENOG, DebConf, and Chaos Communication Congress. In the past, he made mainframe databases work, ISP backbones run, kept the largest IRC network on Earth running, and designed and built a datacenter from scratch. Go through his talks, podcasts, interviews, and articles at https://github.com/RichiH/talks or follow him on Mastodon at https://chaos.social/@RichiH for musings on the intersection of technology and society.",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/XGEJRN_AdgayRu.jpg",
+    "gravatarHash": "3a1d92cd25410d934fda881ed3625aadb5fd666b1edae0f278a96ba9b2f0a1e3"
+  },
+  {
+    "code": "XLD3HJ",
+    "name": "장형기 (Hyunggi Chang)",
+    "biography": "저는 로보틱스, 자율주행, AI 가속기 기술에 관심을 가진 엔지니어입니다. 현재 Tenstorrent에서 AI 팀을 이끌며, 차세대 AI 워크로드를 위한 오픈 RISC-V 기반 하드웨어를 개발하고 있습니다.\r\n업무 외에도 한국 최대 규모의 로보틱스·SLAM 커뮤니티인 Spatial AI KR(구 SLAM KR)을 운영하며, Spatial AI, 컴퓨터비전, 하드웨어 가속기를 잇는 다양한 오픈소스 프로젝트에 기여하고 있습니다.\r\nAI 컴파일러부터 로우레벨 하드웨어 라이브러리까지 완전히 오픈된 시스템을 지향하며, Tenstorrent의 오픈소스 스택(TT-Forge, TT-NN, TT-Metallium, TT-Studio)을 중심으로 개발자 생태계를 확장해 나가고 있습니다.\r\n\r\nHyunggi Chang is an engineer passionate about robotics, autonomous systems, and AI acceleration. He leads the AI team at Tenstorrent Korea, building open and scalable RISC-V-based hardware for next-generation AI workloads.\r\nOutside work, he runs Spatial AI KR (formerly SLAM KR), one of Korea’s largest open communities for robotics and SLAM engineers, and contributes to open-source projects bridging Spatial AI, computer vision, and hardware acceleration.\r\nHe advocates for transparent, end-to-end open systems - from AI compilers to low-level hardware libraries - and works to expand the open-source developer ecosystem around Tenstorrent’s stack (TT-Forge, TT-NN, TT-Metallium, TT-Studio).\r\n\r\nGitHub: changh95",
+    "avatar_url": "https://pretalx.fossforall.org/media/avatars/XLD3HJ_Ee48CLK.jpeg",
+    "gravatarHash": "c53902caf00de0aad3151e0bd205644ce6518274ec720308a865a460ec59aac2"
+  },
+  {
+    "code": "ZYXU99",
+    "name": "남정현",
+    "biography": "Microsoft MVP (2009 ~ 2026)\r\n닷넷데브 커뮤니티 운영진 활동 (2019 ~)\r\n메가존클라우드 소프트웨어 엔지니어",
+    "avatar_url": "",
+    "gravatarHash": "53dc75187fce8b74e356accd44d0a0857b3d9957c2a1ef5a3e3526a4b30f26d3"
+  }
+]

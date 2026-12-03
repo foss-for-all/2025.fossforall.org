@@ -1,0 +1,499 @@
+{
+  "sessions": [
+    {
+      "code": "3NMG8P",
+      "title": "나의 오픈소스 이야기: 한 줄의 코드에서 글로벌 애니메이션 엔진까지",
+      "speakers": [
+        "BSD9GZ"
+      ],
+      "submission_type": 1,
+      "track": 5,
+      "content_locale": "ko",
+      "resources": []
+    },
+    {
+      "code": "7MRBBF",
+      "title": "From Student to Professional: My Journey as an Open Source Developer",
+      "speakers": [
+        "DPAYNK"
+      ],
+      "submission_type": 1,
+      "track": 5,
+      "content_locale": "ko",
+      "resources": [
+        {
+          "resource": "https://docs.google.com/presentation/d/1GjBTD_AP66zP81V9Jvu1EJkSOBlRqfkXA5j2uUNUCEE/edit?usp=sharing",
+          "description": "Slides"
+        }
+      ]
+    },
+    {
+      "code": "7QAXHX",
+      "title": "OSS Case Study: Connect Any LLM - Commercial or Non-Commercial",
+      "speakers": [
+        "7GADBL",
+        "CXHEB7"
+      ],
+      "submission_type": 1,
+      "track": 2,
+      "content_locale": "en",
+      "resources": [
+        {
+          "resource": "https://1drv.ms/b/c/41b917f1613487b5/EcTv_gYbJpVAivSG-Ww6UzgBUTd-N3Ydo-6HOysT51gOSA?e=LHxl9b",
+          "description": "Slide deck"
+        },
+        {
+          "resource": "https://1drv.ms/v/c/41b917f1613487b5/EfS8jeeuUhJHhqD9Hp2-b-ABBIYOL6b03QSxFQdB6JiUDw?e=JHBne1",
+          "description": "Demo video"
+        }
+      ]
+    },
+    {
+      "code": "8RGXDP",
+      "title": "How to collaborate on documents efficiently with ONLYOFFICE Docs?",
+      "speakers": [
+        "F397E8"
+      ],
+      "submission_type": 1,
+      "track": 4,
+      "content_locale": "en",
+      "resources": []
+    },
+    {
+      "code": "8RRKCQ",
+      "title": "Contribute to Infrastructure - 집에서 리눅스 패키지 저장소 미러 돌리기",
+      "speakers": [
+        "ETTZZB"
+      ],
+      "submission_type": 8,
+      "track": 5,
+      "content_locale": "ko",
+      "resources": [
+        {
+          "resource": "https://docs.google.com/presentation/d/1hI4coqrzySl-APrda2hz1xglXUONq4RdOeQwyS36okU/edit?usp=sharing",
+          "description": "발표 자료"
+        }
+      ]
+    },
+    {
+      "code": "9MLFY3",
+      "title": "AT-protocol and Bluesky, a new approach to Open Social",
+      "speakers": [
+        "FNSYXL"
+      ],
+      "submission_type": 1,
+      "track": 9,
+      "content_locale": "ko",
+      "resources": [
+        {
+          "resource": "https://www.figma.com/slides/2yo8Qt3YQjTjwqVEn7bC7g/FOSS-for-all-2025",
+          "description": "슬라이드 (figma)"
+        }
+      ]
+    },
+    {
+      "code": "AUUW3A",
+      "title": "Onboarding Contributors: Lessons Learned",
+      "speakers": [
+        "BCM3F7"
+      ],
+      "submission_type": 8,
+      "track": 5,
+      "content_locale": "en",
+      "resources": [
+        {
+          "resource": "https://docs.google.com/presentation/d/1ZIuTsHqAylhvWHelKLFTqh82TUbZlBJAhN4_vs9Dz8U/edit?usp=sharing",
+          "description": "Onboarding Contributors: Lessons Learned Slides"
+        }
+      ]
+    },
+    {
+      "code": "B78WW8",
+      "title": "The Hitchhiker's Guide to Linux Kernel Contribution",
+      "speakers": [
+        "EAC3VH"
+      ],
+      "submission_type": 1,
+      "track": 1,
+      "content_locale": "en",
+      "resources": [
+        {
+          "resource": "https://docs.google.com/presentation/d/1Nwf1en-tWFN1eIeHrjaDCIb6zCMeXHkFy20IwXD_vhw/edit?usp=sharing",
+          "description": "The Hitchhiker's Guide to Linux Kernel Contribution Presentation Google Slide"
+        }
+      ]
+    },
+    {
+      "code": "D8TBA7",
+      "title": "Let's speak about Accessibility",
+      "speakers": [
+        "L9HMWJ"
+      ],
+      "submission_type": 1,
+      "track": 9,
+      "content_locale": "ko",
+      "resources": []
+    },
+    {
+      "code": "EZWN9F",
+      "title": "Solving Navigation Challenges with Rust",
+      "speakers": [
+        "BCM3F7"
+      ],
+      "submission_type": 1,
+      "track": 2,
+      "content_locale": "en",
+      "resources": [
+        {
+          "resource": "https://docs.google.com/presentation/d/1QU8mEXKmF2mvFTb67dDi3GJw-jtR7jYOwKK0MHJJwUY/edit?usp=sharing",
+          "description": "Solving Navigation Challenges with Rust Slides"
+        }
+      ]
+    },
+    {
+      "code": "FDPK9N",
+      "title": "AI 글쓰기",
+      "speakers": [
+        "RTQMVT"
+      ],
+      "submission_type": 1,
+      "track": 6,
+      "content_locale": "ko",
+      "resources": [
+        {
+          "resource": "https://statkclee.github.io/202511_foss/",
+          "description": "[발표자료] AI Writing - Writing in the ChatGPT AI Era"
+        }
+      ]
+    },
+    {
+      "code": "FGCZNG",
+      "title": "리브레오피스 소개 및 문서 표준과 ODF",
+      "speakers": [
+        "LJWUM8"
+      ],
+      "submission_type": 1,
+      "track": 3,
+      "content_locale": "ko",
+      "resources": [
+        {
+          "resource": "https://pretalx.fossforall.org/media/2025/submissions/FGCZNG/resources/ODF_eW5nA6F.pdf",
+          "description": "PDF file(slide)"
+        },
+        {
+          "resource": "https://docs.google.com/presentation/d/19G9OfSi-ysC19qgFwpSRLHe7IEIBavECTvlGeMAKBSo/edit?usp=sharing",
+          "description": "slide (google docs)"
+        }
+      ]
+    },
+    {
+      "code": "FT78VS",
+      "title": "T2 linux : apple T2 보안칩이 들어간 mac에 Linux 구동하기",
+      "speakers": [],
+      "submission_type": 8,
+      "track": null,
+      "content_locale": "ko",
+      "resources": []
+    },
+    {
+      "code": "FWLRS7",
+      "title": "식탁보 프로젝트 4년간의 여정: 바뀐 것과 바뀌지 않은 것",
+      "speakers": [
+        "ZYXU99"
+      ],
+      "submission_type": 1,
+      "track": 9,
+      "content_locale": "ko",
+      "resources": [
+        {
+          "resource": "https://docs.google.com/presentation/d/1kpRqugjEh87fJ4gk11VqdkEALbZazFeH3ERxooykwV4/edit?usp=sharing",
+          "description": "Deck (Korean)"
+        }
+      ]
+    },
+    {
+      "code": "G8BAYK",
+      "title": "Ciarán O'Riordan's Lightning talks",
+      "speakers": [],
+      "submission_type": 8,
+      "track": null,
+      "content_locale": "en",
+      "resources": []
+    },
+    {
+      "code": "GMXSV8",
+      "title": "FOSDEM - what it is, why we do it, and how",
+      "speakers": [
+        "XGEJRN"
+      ],
+      "submission_type": 1,
+      "track": 5,
+      "content_locale": "en",
+      "resources": []
+    },
+    {
+      "code": "HAAFTZ",
+      "title": "Unstoppable Force Behind Linux on RISC-V",
+      "speakers": [
+        "EHZXGW"
+      ],
+      "submission_type": 1,
+      "track": 5,
+      "content_locale": "en",
+      "resources": [
+        {
+          "resource": "https://docs.google.com/presentation/d/1LmSl8bF3BZbRLaJQPd2dVY0pHWycewS5/edit?usp=drive_link&ouid=100959831972162467635&rtpof=true&sd=true",
+          "description": "Unstoppable force behind linux on RISC-V"
+        }
+      ]
+    },
+    {
+      "code": "HDLR9U",
+      "title": "\"누구나 원하는 오픈소스에 기여를\" 할 수 있게 도와주는, 전세계 유일의 오픈소스 기여모임 커뮤니티 운영기 with AI",
+      "speakers": [
+        "RCJWK7"
+      ],
+      "submission_type": 1,
+      "track": 5,
+      "content_locale": "ko",
+      "resources": [
+        {
+          "resource": "https://docs.google.com/presentation/d/18XwD63ql5n6vaZ1ycfagkTjiRP37ytzvYPy7MS7Ol4I/edit?usp=sharing",
+          "description": "발표 자료 초안 (수정 중)"
+        }
+      ]
+    },
+    {
+      "code": "JWUQBZ",
+      "title": "데비안 프로젝트 기여 고찰: A Study on Contributions to the Debian Project",
+      "speakers": [
+        "9PWGP9"
+      ],
+      "submission_type": 1,
+      "track": 5,
+      "content_locale": "ko",
+      "resources": [
+        {
+          "resource": "https://docs.google.com/presentation/d/18nwuW50BBew-ufNSAsK1Sv2tLhUunc5mejGbHIW9Jy8/",
+          "description": "발표자료 초안 Presentation Draft"
+        }
+      ]
+    },
+    {
+      "code": "L7F38P",
+      "title": "NoSQL 기반 고성능 분산데이터베이스를 활용한 AI Agent 개발",
+      "speakers": [
+        "NLNGX7"
+      ],
+      "submission_type": 1,
+      "track": 9,
+      "content_locale": "ko",
+      "resources": []
+    },
+    {
+      "code": "MECXYA",
+      "title": "Lessons Learned from Raspberry Pi Use Cases: A Deep Dive into Applying Them to Your Projects",
+      "speakers": [
+        "VVRG9Y"
+      ],
+      "submission_type": 1,
+      "track": 9,
+      "content_locale": "en",
+      "resources": [
+        {
+          "resource": "https://pretalx.fossforall.org/media/2025/submissions/MECXYA/resources/Lessons_Learned_from_Raspberry_Pi_Use_Ca_nIrl8cW.pdf",
+          "description": "Lessons Learned from Raspberry Pi Use Cases: A Deep Dive into Applying Them to Your Projects  - Presentation"
+        }
+      ]
+    },
+    {
+      "code": "MFFDFT",
+      "title": "Building community in Taiwan: gathering and collaboration",
+      "speakers": [
+        "JHPRFP"
+      ],
+      "submission_type": 1,
+      "track": 5,
+      "content_locale": "en",
+      "resources": []
+    },
+    {
+      "code": "MHX3EA",
+      "title": "RISC-V Architecture Bootstrapping: An Enterprise Linux Story",
+      "speakers": [
+        "9AKWQ7"
+      ],
+      "submission_type": 1,
+      "track": 9,
+      "content_locale": "en",
+      "resources": []
+    },
+    {
+      "code": "MZ3WQG",
+      "title": "야크 셰이빙: 새로운 오픈 소스의 원동력 / Embracing yak shaving",
+      "speakers": [
+        "LAY7R9"
+      ],
+      "submission_type": 1,
+      "track": 5,
+      "content_locale": "ko",
+      "resources": [
+        {
+          "resource": "https://docs.google.com/presentation/d/11cAmiOkI2bvqfon7ZX_YvV2OqLoKB_gJHxl7OcfsFJU/edit?usp=sharing",
+          "description": "발표 자료 (한국어): 〈야크 셰이빙: 새로운 오픈 소스의 원동력〉"
+        },
+        {
+          "resource": "https://docs.google.com/presentation/d/1BtUm8A8JuEZXxoovPRUPrvgMDTMf4kBOEBKe64cjrFI/edit?usp=sharing",
+          "description": "Slide deck (English): Embracing yak shaving"
+        }
+      ]
+    },
+    {
+      "code": "NYRUMJ",
+      "title": "Plain Text Accounting with hledger",
+      "speakers": [
+        "HNECMJ"
+      ],
+      "submission_type": 1,
+      "track": 8,
+      "content_locale": "ko",
+      "resources": [
+        {
+          "resource": "https://docs.google.com/presentation/d/17kkPlLOFhpwfEIhHfT0hJ1PRmZ6-Tq7JIAdTAhjp24A/edit?usp=sharing",
+          "description": "발표자료 Talk slide"
+        }
+      ]
+    },
+    {
+      "code": "S98SLR",
+      "title": "일반인을 위한 오픈소스 프로젝트 운영하기 (KLAS Helper)",
+      "speakers": [
+        "PKGFPR"
+      ],
+      "submission_type": 1,
+      "track": 8,
+      "content_locale": "ko",
+      "resources": [
+        {
+          "resource": "https://docs.google.com/presentation/d/1J0tu0MRhrsymRdY1ZHIrqYCdxFNb4YNtdhw0zf4HgOw/edit?usp=sharing",
+          "description": "발표 슬라이드"
+        }
+      ]
+    },
+    {
+      "code": "SVURQL",
+      "title": "LibreOffice 확장, H2O restart 의 개발 및 오픈소스 경험",
+      "speakers": [
+        "GXDNSY"
+      ],
+      "submission_type": 1,
+      "track": 3,
+      "content_locale": "ko",
+      "resources": [
+        {
+          "resource": "https://docs.google.com/presentation/d/e/2PACX-1vTNXOZC5hmc_Sw7zAIzbtG1utm6mFG8l-VLbJ2gaKgUnn_nObhHNrXz_6UdqChTp3uCGctbFoDLIRJ0/pub?start=false&loop=false&delayms=3000",
+          "description": "발표 자료"
+        }
+      ]
+    },
+    {
+      "code": "TEPGGW",
+      "title": "Tenstorrent - 오픈소스 CPU와 AI 가속기",
+      "speakers": [
+        "XLD3HJ"
+      ],
+      "submission_type": 1,
+      "track": 2,
+      "content_locale": "ko",
+      "resources": []
+    },
+    {
+      "code": "ZUDSPS",
+      "title": "COSCUP In Taiwan",
+      "speakers": [],
+      "submission_type": 8,
+      "track": null,
+      "content_locale": "en",
+      "resources": []
+    }
+  ],
+  "tracks": [
+    {
+      "id": 1,
+      "name": {
+        "en": "운영체제와 배포판 (Operating Systems & Distros)",
+        "ko": "운영체제와 배포판 (Operating Systems & Distros)"
+      }
+    },
+    {
+      "id": 2,
+      "name": {
+        "en": "개발 언어 및 툴체인 (Programming Languages & Tooling)",
+        "ko": "개발 언어 및 툴체인 (Programming Languages & Tooling)"
+      }
+    },
+    {
+      "id": 3,
+      "name": {
+        "en": "데스크탑 & 사용자 경험 (Desktop & UX)",
+        "ko": "데스크탑 & 사용자 경험 (Desktop & UX)"
+      }
+    },
+    {
+      "id": 4,
+      "name": {
+        "en": "서버 & 클라우드 인프라 (Servers, DevOps & Cloud)",
+        "ko": "서버 & 클라우드 인프라 (Servers, DevOps & Cloud)"
+      }
+    },
+    {
+      "id": 5,
+      "name": {
+        "en": "커뮤니티와 기여문화 (Community & Contribution)",
+        "ko": "커뮤니티와 기여문화 (Community & Contribution)"
+      }
+    },
+    {
+      "id": 6,
+      "name": {
+        "en": "교육과 디지털 리터러시 (Education & Digital Literacy)",
+        "ko": "교육과 디지털 리터러시 (Education & Digital Literacy)"
+      }
+    },
+    {
+      "id": 7,
+      "name": {
+        "en": "보안과 프라이버시 (Security & Privacy)",
+        "ko": "보안과 프라이버시 (Security & Privacy)"
+      }
+    },
+    {
+      "id": 8,
+      "name": {
+        "en": "사회적 영향과 공공기여 (FOSS for Society)",
+        "ko": "사회적 영향과 공공기여 (FOSS for Society)"
+      }
+    },
+    {
+      "id": 9,
+      "name": {
+        "en": "Etc",
+        "ko": "기타"
+      }
+    }
+  ],
+  "submissionTypes": [
+    {
+      "id": 1,
+      "name": "Talk"
+    },
+    {
+      "id": 7,
+      "name": "Booth"
+    },
+    {
+      "id": 8,
+      "name": "Lightning Talk"
+    }
+  ]
+}

@@ -2,12 +2,13 @@
 const { lang } = Astro.props;
 import { WebsiteConfig } from "@/config";
 import { useTranslations } from "@/i18n/utils";
+import sessionsData from "@/data/pretalx/sessions.json";
+import speakersData from "@/data/pretalx/speakers.json";
 
 const config = WebsiteConfig(lang);
 const t = useTranslations(lang);
 
 interface SubmissionResource {
-    id: number;
     resource: string;
     description: string;
 }
@@ -17,41 +18,19 @@ interface Submission {
     title: string;
     speakers: string[];
     submission_type: number;
-    track: number;
-    tags: number[];
-    state: string;
-    abstract: string;
-    description: string;
-    duration: number;
-    slot_count: number;
+    track: number | null;
     content_locale: string;
-    do_not_record: boolean;
-    image: string;
     resources: SubmissionResource[];
-    slots: number[];
-    answers: number[];
 }
 
 interface Speaker {
     code: string;
     name: string;
-    biography: string;
-    submissions: string[];
-    avatar_url: string;
-    answers: string[];
-    email: string;
-    timezone: string;
-    locale: string;
-    has_arrived: boolean;
 }
 
 interface Track {
     id: number;
-    name: Map<string, string>;
-    description: Map<string, string>;
-    color: string;
-    position: number;
-    requires_access_code: boolean;
+    name: Record<string, string>;
 }
 
 interface SubmissionType {
@@ -59,16 +38,10 @@ interface SubmissionType {
     name: string;
 }
 
-const sessionResponse = await fetch(
-    `${config.pretalx.baseUrl}/api/events/${config.pretalx.eventSlug}/submissions/?state=confirmed&expand=resources`,
-    {
-        headers: new Headers({
-            Authorization: "Token " + import.meta.env.PRETALX_TOKEN,
-        }),
-    },
-);
-const sessionData = await sessionResponse.json();
-const sessions: Submission[] = sessionData?.results || [];
+const sessions: Submission[] = sessionsData.sessions;
+const speakers: Speaker[] = speakersData;
+const tracks: Track[] = sessionsData.tracks;
+const submissionTypes: SubmissionType[] = sessionsData.submissionTypes;
 
 const youtubeLinks: Record<string, string> = {};
 for (const session of sessions) {
@@ -80,54 +53,12 @@ for (const session of sessions) {
     }
 }
 
-const speakerResponse = await fetch(
-    `${config.pretalx.baseUrl}/api/events/${config.pretalx.eventSlug}/speakers/`,
-    {
-        headers: new Headers({
-            Authorization: "Token " + import.meta.env.PRETALX_TOKEN,
-        }),
-    },
-);
-const speakerData = await speakerResponse.json();
-const speakers: Speaker[] = speakerData?.results || [];
-
-const trackResponse = await fetch(
-    `${config.pretalx.baseUrl}/api/events/${config.pretalx.eventSlug}/tracks/`,
-    {
-        headers: new Headers({
-            Authorization: "Token " + import.meta.env.PRETALX_TOKEN,
-        }),
-    },
-);
-const trackData = await trackResponse.json();
-const tracks: Track[] = trackData?.results || [];
-
-
-let submissionTypes: SubmissionType[] = [];
-try {
-    const submissionTypeResponse = await fetch(
-        `${config.pretalx.baseUrl}/api/events/${config.pretalx.eventSlug}/submission_types/`,
-        {
-            headers: new Headers({
-                Authorization: "Token " + import.meta.env.PRETALX_TOKEN,
-            }),
-        },
-    );
-    if (submissionTypeResponse.ok) {
-        submissionTypes = (await submissionTypeResponse.json())["results"];
-    }
-} catch (error) {
-    console.error("Failed to fetch submission types:", error);
-}
-
-// Map submission type IDs to display names
 const typeIdToName: { [key: number]: string } = {
     1: "Session",
     8: "Lightning Talk",
 };
 
-// Find keynote speakers
-const keynoteSpakers = speakers
+const keynoteSpeakers = speakers
     .filter(
         (speaker) =>
             speaker.name.includes("Hong Minhee") ||
@@ -136,7 +67,6 @@ const keynoteSpakers = speakers
     )
     .map((speaker) => speaker.code);
 
-// Group sessions: separate keynotes from other submissions by type
 interface GroupedSessionsMap {
     [key: string]: Submission[];
 }
@@ -145,18 +75,16 @@ const groupedSessions: GroupedSessionsMap = {
 };
 
 sessions.forEach((session) => {
-    // Check if this is a keynote (has keynote speakers)
     const isKeynote = session.speakers.some((speaker) =>
-        keynoteSpakers.includes(speaker),
+        keynoteSpeakers.includes(speaker),
     );
 
     if (isKeynote) {
         groupedSessions["Keynote"].push(session);
     } else {
-        // Group by submission type name
         const typeName =
             typeIdToName[session.submission_type] ||
-            submissionTypes.find((t) => t.id === session.submission_type)?.name ||
+            submissionTypes.find((type) => type.id === session.submission_type)?.name ||
             `Type ${session.submission_type}`;
         if (!groupedSessions[typeName]) {
             groupedSessions[typeName] = [];
@@ -165,10 +93,8 @@ sessions.forEach((session) => {
     }
 });
 
-// Define custom sort order for submission types
 const typeOrder = ["Keynote", "Session", "Lightning Talk"];
 
-// Sort groups by custom order
 const sortedGroups = Object.entries(groupedSessions).sort((a, b) => {
     const indexA = typeOrder.findIndex((type) =>
         a[0].toLowerCase().includes(type.toLowerCase()),
@@ -177,15 +103,26 @@ const sortedGroups = Object.entries(groupedSessions).sort((a, b) => {
         b[0].toLowerCase().includes(type.toLowerCase()),
     );
 
-    // If both are in the order list, use that order
     if (indexA !== -1 && indexB !== -1) return indexA - indexB;
-    // If only one is in the order list, prioritize it
     if (indexA !== -1) return -1;
     if (indexB !== -1) return 1;
-    // Otherwise, keep alphabetical order
     return a[0].localeCompare(b[0]);
 });
 ---
+
+<div class="mb-5">
+    <a
+        href="https://www.youtube.com/@FOSSforAll"
+        class="button is-danger is-outlined"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        <span class="icon">
+            <i class="fa-brands fa-youtube" />
+        </span>
+        <span>{t('session.youtubeChannel')}</span>
+    </a>
+</div>
 
 <div class="columns is-multiline">
     {
@@ -234,8 +171,8 @@ const sortedGroups = Object.entries(groupedSessions).sort((a, b) => {
                                 </div>
                                 <div class="buttons" style="margin-top: 1rem;">
                                     <a
-                                        href={`${config.pretalx.baseUrl}/${config.pretalx.eventSlug}/talk/${session.code}`}
-                                        class="button is-link is-outlined"
+                                        href={`${config.pretalx.baseUrl}/${config.pretalx.eventSlug}/talk/${session.code}/`}
+                                        class="button is-link is-outlined session-detail-link"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                     >
@@ -246,7 +183,7 @@ const sortedGroups = Object.entries(groupedSessions).sort((a, b) => {
                                     </a>
                                     <a
                                         href={`${config.pretalx.baseUrl}/${config.pretalx.eventSlug}/talk/${session.code}/feedback/`}
-                                        class="button is-primary"
+                                        class="button is-primary session-action-link"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                     >
@@ -258,7 +195,7 @@ const sortedGroups = Object.entries(groupedSessions).sort((a, b) => {
                                     {youtubeLinks[session.code] && (
                                         <a
                                             href={youtubeLinks[session.code]}
-                                            class="button is-danger is-outlined"
+                                            class="button is-danger is-outlined session-action-link"
                                             target="_blank"
                                             rel="noopener noreferrer"
                                         >
@@ -280,6 +217,7 @@ const sortedGroups = Object.entries(groupedSessions).sort((a, b) => {
 
 <style>
     .card {
+        position: relative;
         transition: transform 0.2s ease;
     }
 
@@ -287,5 +225,17 @@ const sortedGroups = Object.entries(groupedSessions).sort((a, b) => {
         transform: translateY(-2px);
         box-shadow: 0 0.5em 1em -0.125em rgba(10, 10, 10, 0.1),
             0 0px 0 1px rgba(10, 10, 10, 0.02);
+    }
+
+    /* Stretch the detail link across the card while keeping sibling buttons clickable. */
+    .session-detail-link::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+    }
+
+    .session-action-link {
+        position: relative;
+        z-index: 1;
     }
 </style>
