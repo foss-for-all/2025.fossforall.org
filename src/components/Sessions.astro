@@ -72,14 +72,7 @@ const typeIdToName: { [key: number]: string } = {
     8: "Lightning Talk",
 };
 
-const keynoteSpeakers = speakers
-    .filter(
-        (speaker) =>
-            speaker.name.includes("Hong Minhee") ||
-            speaker.name.includes("RichiH") ||
-            speaker.name.includes("이세현"),
-    )
-    .map((speaker) => speaker.code);
+const keynoteSpeakers = config.pretalx.keynoteSpeakers;
 
 interface GroupedSessionsMap {
     [key: string]: Submission[];
