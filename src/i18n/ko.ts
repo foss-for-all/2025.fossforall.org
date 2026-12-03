@@ -44,5 +44,6 @@ export default {
     "session.feedback": "피드백",
     "session.video": "영상 보기",
     "session.youtubeChannel": "발표 영상 보기 (YouTube)",
+    "session.videoNotice": "발표자의 요청이나 녹화 문제로 일부 세션의 영상은 공개되지 않았습니다.",
   },
 };

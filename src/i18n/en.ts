@@ -44,5 +44,6 @@ export default {
     "session.feedback": "Feedback",
     "session.video": "Watch Video",
     "session.youtubeChannel": "Watch Session Videos on YouTube",
+    "session.videoNotice": "Some session videos are unavailable due to speaker requests or recording issues.",
   },
 };
