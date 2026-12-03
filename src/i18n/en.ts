@@ -44,6 +44,7 @@ export default {
     "session.feedback": "Feedback",
     "session.video": "Watch Video",
     "session.transcript": "Read Transcript",
+    "session.materials": "Materials",
     "session.youtubeChannel": "Watch Session Videos on YouTube",
     "session.videoNotice": "Some session videos are unavailable due to speaker requests or recording issues. Live transcripts (TXT) are provided for sessions affected by audio loss.",
   },

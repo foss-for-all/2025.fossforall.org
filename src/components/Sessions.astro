@@ -44,11 +44,18 @@ const tracks: Track[] = sessionsData.tracks;
 const submissionTypes: SubmissionType[] = sessionsData.submissionTypes;
 
 const youtubeLinks: Record<string, string> = {};
+const materialLinks: Record<string, { url: string; label: string }[]> = {};
 for (const session of sessions) {
     for (const resource of session.resources || []) {
-        if (resource.resource && (resource.resource.includes('youtube.com') || resource.resource.includes('youtu.be'))) {
-            youtubeLinks[session.code] = resource.resource;
-            break;
+        if (!resource.resource) continue;
+        if (resource.resource.includes('youtube.com') || resource.resource.includes('youtu.be')) {
+            if (!youtubeLinks[session.code]) youtubeLinks[session.code] = resource.resource;
+        } else {
+            if (!materialLinks[session.code]) materialLinks[session.code] = [];
+            materialLinks[session.code].push({
+                url: resource.resource,
+                label: resource.description?.trim() || t('session.materials'),
+            });
         }
     }
 }
@@ -177,6 +184,20 @@ const sortedGroups = Object.entries(groupedSessions).sort((a, b) => {
                                     </span>
                                     <span>{session.content_locale}</span>
                                 </div>
+                                {materialLinks[session.code]?.length > 0 && (
+                                    <div class="content is-small mt-3 mb-2">
+                                        <p class="has-text-weight-semibold mb-1">{t('session.materials')}</p>
+                                        <ul class="mt-1">
+                                            {materialLinks[session.code].map((item) => (
+                                                <li>
+                                                    <a href={item.url} target="_blank" rel="noopener noreferrer">
+                                                        {item.label}
+                                                    </a>
+                                                </li>
+                                            ))}
+                                        </ul>
+                                    </div>
+                                )}
                                 <div class="buttons" style="margin-top: 1rem;">
                                     <a
                                         href={`${config.pretalx.baseUrl}/${config.pretalx.eventSlug}/talk/${session.code}/`}
