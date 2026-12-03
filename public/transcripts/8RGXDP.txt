@@ -1,0 +1,55 @@
+﻿Title: How to collaborate on documents efficiently with ONLYOFFICE Docs?
+Speaker: Ekaterina Choi
+Event: FOSS for All Conference 2025 (2025-11-08)
+Note: Automatically generated live transcript. May contain speech recognition errors.
+
+[00:00] Hello everyone, and welcome to my session about effective document editing with Only Office. My name is Ikaterina Choi and I'm going to walk you through our collaboration solution, Only Office Docs, its editors and benefits for users and companies.
+[00:18] So what is on the Office Only Office is an open source office software project with focus on advanced and secure office solutions. With over 15,000,000 users worldwide, it is recognized for its innovation in the online office domain.
+[00:35] The only office ecosystem includes collaborative applications such as online editors for text documents.
+[00:44] Spreadsheets, presentations, forms and PDFs, along with a room-based collaborative platform.
+[00:52] With uh, only Office Document Editor, users can perform all the usual operations with text, apply complex formatting including academic features such as table of contents or cross-references, as well as work with all kinds of objects.
+[01:13] A spreadsheet editor allows automating calculations and achieving accurate results by choosing amongst over 400 available functions and formulas.
+[01:25] Also we have instruments for filtering and sorting to automate common and repetitive tasks in spreadsheets. We provide macros based on JavaScript language.
+[01:37] The Presentation Editor allows creating presentations using a wide selection of formatting tools, objects, and style options. Radiomated transitions and animations will make your presentation more interactive. With Presenter View mode, you can add notes to highlight important speech parts and comfortably navigates through slides.
+[02:03] The PDF editor, um allows viewing and navigating PDF pages, editing, co-authoring and annotating text in, searching images and hyperlinks, adding comments, and et cetera.
+[02:18] So it's possible to turn any Office doc into PDF for further convenient distribution, as well as convert PDF into docs for editing.
+[02:29] So you can converge the files inside the editors.
+[02:37] Uh, the diagram viewer allows opening diagram files in visual format We as DX.
+[02:46] So only Office native formats are Open Office Open XML.
+[02:52] It helps reach maximum compatibility with docs, XLSX and PPTX files and avoid the issues by format conversion.
+[03:04] So they're up to date technology stack of only Office allows implementing the latest technologies.
+[03:12] It's possible to connect any AI model, including a local one, for summarizing, translating and reviewing and rewriting text, fixing grammar and spelling, generating images, and more besides.
+[03:27] The AI inline agent that is available within only office editors through a floating CS GO allows users to communicate in natural language to perform common tasks without searching menus.
+[03:41] The agent keeps your conversation history, allowing you to refine results step by step or continue complex requests.
+[03:57] So talking about only Office, we must say that collaboration is one of the strongest advantages of only Office docs. While working on the same document on the same server, each user can activate any feature or choose any mode independently of all other users.
+[04:15] Such freedom of editing for each user is achieved since document processing is performed on the client side.
+[04:27] So the suit comes with built in features to help you stay compliant with HIPAA and GDPR privacy regulations.
+[04:39] The data security is of course a crucial question for everyone who works in docs online. So only Office provides A comprehensive level of security when it comes to online editing, online document editing and collaboration.
+[04:57] Https://protocol encrypts your traffic.
+[05:01] JWT protects documents from unauthorized access.
+[05:07] So it's possible to restrict copying, downloading and printing.
+[05:12] Set flexible access rights, enable watermarking, apply password protection and E signatures.
+[05:22] So only Office can be deployed on your own private network so that you get a full control and full access over your data.
+[05:33] Umm, let's talk about integrations a little bit.
+[05:39] So integrations play really important role in the only office ecosystem.
+[05:45] Only Office Docs can be integrated with various cloud services and platforms as well as you are able to embed the editors into your own web service.
+[05:57] So we count more than 40.
+[06:00] Ready to use apps, for example such well known integrations as UDO, Moodle.
+[06:07] Confluence on cloud and many others. So the connectors are based on API and Whoopi.
+[06:18] Umm On the Office solutions can be deployed on any platform, including Windows, Linux, Mac OS, Android, iOS, and any other device. On the Office Docs allows users to easily edit and collaborate on the go on any smartphone or tablet by switching to the mobile web version or using.
+[06:41] Native mobile apps.
+[06:43] Desktop editors are also available.
+[06:47] So if necessary you can connect the desktop app.
+[06:50] To the cloud.
+[06:55] In the recent release 9.0, we added new slick interface diagram viewer collaboration in PDF. And of course we invested a lot of efforts in AI enhancement, mainly OCR to recognize printed documents, using AI to write and convert macros.
+[07:18] Last but not least, only Office has flexible pricing which depends on the development model.
+[07:25] So you may install only Office on your local server or if you do not have one, your option is cloud hosting where we securely securely host and maintain the entire solution.
+[07:41] So only Office is trusted by individual users and business teams from small middle sized enterprises to Ledger enterprises.
+[07:53] For document security advantages, our solution is implemented in financial institutions.
+[08:01] Financial institutions.
+[08:02] Scientific organizations including European CERN, governments, education where universities can benefit from integration with LMS like Moodle.
+[08:17] Only Office has numerous awards from authorized organizations and is highly rated by users on services like Kaptara and Get Apps.
+[08:31] Here are the platforms with their high rating.
+[08:37] So that was actually it for a brief introduction of our project.
+[08:44] Thank you so much for your attention and we are always happy to stay with the global open source community. Also on this event, if you have any suggestions or any questions or if you want to connect with our team, you're welcome to visit our booth at the SP.
+[09:00] Section. Thank you.

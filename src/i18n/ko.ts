@@ -43,7 +43,8 @@ export default {
     "nav.team": "준비한 사람들",
     "session.feedback": "피드백",
     "session.video": "영상 보기",
+    "session.transcript": "전사본 보기",
     "session.youtubeChannel": "발표 영상 보기 (YouTube)",
-    "session.videoNotice": "발표자의 요청이나 녹화 문제로 일부 세션의 영상은 공개되지 않았습니다.",
+    "session.videoNotice": "발표자의 요청이나 녹화 문제로 일부 세션의 영상은 공개되지 않았습니다. 음성 녹화가 분실된 일부 세션은 실시간 전사본(TXT)을 제공합니다.",
   },
 };

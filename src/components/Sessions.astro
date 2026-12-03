@@ -53,6 +53,13 @@ for (const session of sessions) {
     }
 }
 
+const transcriptLinks: Record<string, string> = {
+    MHX3EA: '/transcripts/MHX3EA.txt',
+    '8RGXDP': '/transcripts/8RGXDP.txt',
+    SVURQL: '/transcripts/SVURQL.txt',
+    FGCZNG: '/transcripts/FGCZNG.txt',
+};
+
 const typeIdToName: { [key: number]: string } = {
     1: "Session",
     8: "Lightning Talk",
@@ -204,6 +211,19 @@ const sortedGroups = Object.entries(groupedSessions).sort((a, b) => {
                                                 <i class="fa-brands fa-youtube" />
                                             </span>
                                             <span>{t('session.video')}</span>
+                                        </a>
+                                    )}
+                                    {transcriptLinks[session.code] && (
+                                        <a
+                                            href={transcriptLinks[session.code]}
+                                            class="button is-info is-outlined"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                        >
+                                            <span class="icon">
+                                                <i class="fa-solid fa-file-lines" />
+                                            </span>
+                                            <span>{t('session.transcript')}</span>
                                         </a>
                                     )}
                                 </div>
