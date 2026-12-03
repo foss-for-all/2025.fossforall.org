@@ -172,7 +172,7 @@ const sortedGroups = Object.entries(groupedSessions).sort((a, b) => {
                                 <div class="buttons" style="margin-top: 1rem;">
                                     <a
                                         href={`${config.pretalx.baseUrl}/${config.pretalx.eventSlug}/talk/${session.code}/`}
-                                        class="button is-link is-outlined session-detail-link"
+                                        class="button is-link is-outlined"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                     >
@@ -183,7 +183,7 @@ const sortedGroups = Object.entries(groupedSessions).sort((a, b) => {
                                     </a>
                                     <a
                                         href={`${config.pretalx.baseUrl}/${config.pretalx.eventSlug}/talk/${session.code}/feedback/`}
-                                        class="button is-primary session-action-link"
+                                        class="button is-primary"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                     >
@@ -195,7 +195,7 @@ const sortedGroups = Object.entries(groupedSessions).sort((a, b) => {
                                     {youtubeLinks[session.code] && (
                                         <a
                                             href={youtubeLinks[session.code]}
-                                            class="button is-danger is-outlined session-action-link"
+                                            class="button is-danger is-outlined"
                                             target="_blank"
                                             rel="noopener noreferrer"
                                         >
@@ -216,26 +216,15 @@ const sortedGroups = Object.entries(groupedSessions).sort((a, b) => {
 </div>
 
 <style>
+    /* Override global clickable card styles since actions live on the buttons inside. */
     .card {
-        position: relative;
-        transition: transform 0.2s ease;
+        cursor: default;
+        transition: none;
     }
 
     .card:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 0.5em 1em -0.125em rgba(10, 10, 10, 0.1),
-            0 0px 0 1px rgba(10, 10, 10, 0.02);
-    }
-
-    /* Stretch the detail link across the card while keeping sibling buttons clickable. */
-    .session-detail-link::after {
-        content: "";
-        position: absolute;
-        inset: 0;
-    }
-
-    .session-action-link {
-        position: relative;
-        z-index: 1;
+        opacity: 1;
+        transform: none;
+        box-shadow: var(--bulma-card-shadow);
     }
 </style>

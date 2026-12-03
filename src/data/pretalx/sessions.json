@@ -9,7 +9,12 @@
       "submission_type": 1,
       "track": 5,
       "content_locale": "ko",
-      "resources": []
+      "resources": [
+        {
+          "resource": "https://www.youtube.com/watch?v=-HJj4CBUVUE",
+          "description": "YouTube"
+        }
+      ]
     },
     {
       "code": "7MRBBF",
@@ -24,6 +29,10 @@
         {
           "resource": "https://docs.google.com/presentation/d/1GjBTD_AP66zP81V9Jvu1EJkSOBlRqfkXA5j2uUNUCEE/edit?usp=sharing",
           "description": "Slides"
+        },
+        {
+          "resource": "https://www.youtube.com/watch?v=nxPvFPIwDOA",
+          "description": "YouTube"
         }
       ]
     },
@@ -45,6 +54,10 @@
         {
           "resource": "https://1drv.ms/v/c/41b917f1613487b5/EfS8jeeuUhJHhqD9Hp2-b-ABBIYOL6b03QSxFQdB6JiUDw?e=JHBne1",
           "description": "Demo video"
+        },
+        {
+          "resource": "https://www.youtube.com/watch?v=FX_P7_hVo1s",
+          "description": "YouTube"
         }
       ]
     },
@@ -88,6 +101,10 @@
         {
           "resource": "https://www.figma.com/slides/2yo8Qt3YQjTjwqVEn7bC7g/FOSS-for-all-2025",
           "description": "슬라이드 (figma)"
+        },
+        {
+          "resource": "https://www.youtube.com/watch?v=RTl60BKSnOg",
+          "description": "YouTube"
         }
       ]
     },
@@ -120,6 +137,10 @@
         {
           "resource": "https://docs.google.com/presentation/d/1Nwf1en-tWFN1eIeHrjaDCIb6zCMeXHkFy20IwXD_vhw/edit?usp=sharing",
           "description": "The Hitchhiker's Guide to Linux Kernel Contribution Presentation Google Slide"
+        },
+        {
+          "resource": "https://www.youtube.com/watch?v=Qjw66AhTnCY",
+          "description": "YouTube"
         }
       ]
     },
@@ -132,7 +153,12 @@
       "submission_type": 1,
       "track": 9,
       "content_locale": "ko",
-      "resources": []
+      "resources": [
+        {
+          "resource": "https://www.youtube.com/watch?v=ZSuEIYBHX1M",
+          "description": "YouTube"
+        }
+      ]
     },
     {
       "code": "EZWN9F",
@@ -147,6 +173,10 @@
         {
           "resource": "https://docs.google.com/presentation/d/1QU8mEXKmF2mvFTb67dDi3GJw-jtR7jYOwKK0MHJJwUY/edit?usp=sharing",
           "description": "Solving Navigation Challenges with Rust Slides"
+        },
+        {
+          "resource": "https://www.youtube.com/watch?v=ZXorKUMAaN8",
+          "description": "YouTube"
         }
       ]
     },
@@ -163,6 +193,10 @@
         {
           "resource": "https://statkclee.github.io/202511_foss/",
           "description": "[발표자료] AI Writing - Writing in the ChatGPT AI Era"
+        },
+        {
+          "resource": "https://www.youtube.com/watch?v=4TstWSk1Zm0",
+          "description": "YouTube"
         }
       ]
     },
@@ -208,6 +242,10 @@
         {
           "resource": "https://docs.google.com/presentation/d/1kpRqugjEh87fJ4gk11VqdkEALbZazFeH3ERxooykwV4/edit?usp=sharing",
           "description": "Deck (Korean)"
+        },
+        {
+          "resource": "https://www.youtube.com/watch?v=9f3EJ95sggM",
+          "description": "YouTube"
         }
       ]
     },
@@ -229,7 +267,12 @@
       "submission_type": 1,
       "track": 5,
       "content_locale": "en",
-      "resources": []
+      "resources": [
+        {
+          "resource": "https://www.youtube.com/watch?v=zCmsUkPkIlI",
+          "description": "YouTube"
+        }
+      ]
     },
     {
       "code": "HAAFTZ",
@@ -244,6 +287,10 @@
         {
           "resource": "https://docs.google.com/presentation/d/1LmSl8bF3BZbRLaJQPd2dVY0pHWycewS5/edit?usp=drive_link&ouid=100959831972162467635&rtpof=true&sd=true",
           "description": "Unstoppable force behind linux on RISC-V"
+        },
+        {
+          "resource": "https://www.youtube.com/watch?v=Gw2F1dx_X9s",
+          "description": "YouTube"
         }
       ]
     },
@@ -260,6 +307,10 @@
         {
           "resource": "https://docs.google.com/presentation/d/18XwD63ql5n6vaZ1ycfagkTjiRP37ytzvYPy7MS7Ol4I/edit?usp=sharing",
           "description": "발표 자료 초안 (수정 중)"
+        },
+        {
+          "resource": "https://www.youtube.com/watch?v=LUsP41T3BOc",
+          "description": "YouTube"
         }
       ]
     },
@@ -276,6 +327,10 @@
         {
           "resource": "https://docs.google.com/presentation/d/18nwuW50BBew-ufNSAsK1Sv2tLhUunc5mejGbHIW9Jy8/",
           "description": "발표자료 초안 Presentation Draft"
+        },
+        {
+          "resource": "https://www.youtube.com/watch?v=_6p5LZZ82Ec",
+          "description": "YouTube"
         }
       ]
     },
@@ -303,6 +358,10 @@
         {
           "resource": "https://pretalx.fossforall.org/media/2025/submissions/MECXYA/resources/Lessons_Learned_from_Raspberry_Pi_Use_Ca_nIrl8cW.pdf",
           "description": "Lessons Learned from Raspberry Pi Use Cases: A Deep Dive into Applying Them to Your Projects  - Presentation"
+        },
+        {
+          "resource": "https://www.youtube.com/watch?v=Mhxka198x54",
+          "description": "YouTube"
         }
       ]
     },
@@ -315,7 +374,12 @@
       "submission_type": 1,
       "track": 5,
       "content_locale": "en",
-      "resources": []
+      "resources": [
+        {
+          "resource": "https://www.youtube.com/watch?v=dWI6TDHJ8NQ",
+          "description": "YouTube"
+        }
+      ]
     },
     {
       "code": "MHX3EA",
@@ -345,6 +409,10 @@
         {
           "resource": "https://docs.google.com/presentation/d/1BtUm8A8JuEZXxoovPRUPrvgMDTMf4kBOEBKe64cjrFI/edit?usp=sharing",
           "description": "Slide deck (English): Embracing yak shaving"
+        },
+        {
+          "resource": "https://www.youtube.com/watch?v=1igX_HAyGiM",
+          "description": "YouTube"
         }
       ]
     },
@@ -361,6 +429,10 @@
         {
           "resource": "https://docs.google.com/presentation/d/17kkPlLOFhpwfEIhHfT0hJ1PRmZ6-Tq7JIAdTAhjp24A/edit?usp=sharing",
           "description": "발표자료 Talk slide"
+        },
+        {
+          "resource": "https://www.youtube.com/watch?v=FRw0NiYqyJc",
+          "description": "YouTube"
         }
       ]
     },
@@ -377,6 +449,10 @@
         {
           "resource": "https://docs.google.com/presentation/d/1J0tu0MRhrsymRdY1ZHIrqYCdxFNb4YNtdhw0zf4HgOw/edit?usp=sharing",
           "description": "발표 슬라이드"
+        },
+        {
+          "resource": "https://www.youtube.com/watch?v=_bAPgQC1k1M",
+          "description": "YouTube"
         }
       ]
     },
@@ -405,7 +481,12 @@
       "submission_type": 1,
       "track": 2,
       "content_locale": "ko",
-      "resources": []
+      "resources": [
+        {
+          "resource": "https://www.youtube.com/watch?v=ctAy8iMX2d8",
+          "description": "YouTube"
+        }
+      ]
     },
     {
       "code": "ZUDSPS",
