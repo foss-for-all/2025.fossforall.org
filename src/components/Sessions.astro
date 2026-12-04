@@ -52,6 +52,7 @@ function getMaterialTag(description: string, url: string, index: number): string
     if (/demo/i.test(description)) return lang === 'ko' ? '데모 영상' : 'Demo Video';
     if (/slide deck/i.test(description)) return lang === 'ko' ? '슬라이드' : 'Slides';
     if (/\.pdf($|\?)/i.test(url) || /\bpdf\b/i.test(description)) return 'PDF';
+    if (url.includes('figma.com') || /figma/i.test(description)) return 'Figma';
     if (url.includes('docs.google.com/presentation') || /google/i.test(description)) return 'Google Slides';
     return String(index + 1);
 }

@@ -11,6 +11,10 @@
       "content_locale": "ko",
       "resources": [
         {
+          "resource": "https://pretalx.fossforall.org/media/2025/submissions/3NMG8P/resources/FOSS_for_All_____a8ufzGp.pdf",
+          "description": "발표자료 슬라이드"
+        },
+        {
           "resource": "https://www.youtube.com/watch?v=-HJj4CBUVUE",
           "description": "YouTube"
         }
@@ -101,6 +105,10 @@
         {
           "resource": "https://www.figma.com/slides/2yo8Qt3YQjTjwqVEn7bC7g/FOSS-for-all-2025",
           "description": "슬라이드 (figma)"
+        },
+        {
+          "resource": "https://pretalx.fossforall.org/media/2025/submissions/9MLFY3/resources/FOSS-for-all-2025-low_jo5PQDp.pdf",
+          "description": "슬라이드 (pdf)"
         },
         {
           "resource": "https://www.youtube.com/watch?v=RTl60BKSnOg",
